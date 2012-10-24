@@ -12,23 +12,23 @@ To install the R code, you must download the R package from "...". Then run the 
 In case you are unfamiliar with iGraph in R this should get you started.
 
 ###Case 1: Just the Graph
-`
-#First create an iGraph
-g <- graph.ring(45)
-
-#Now we will push just the network to Cytoscape
-g <- pushNetwork("Test1",g,table=FALSE)
-
-#Lets modify the graph a bit
-g <- g - vertex(5)
-g <- g + vertex(45)
-g <- g + edge(45,4)
-
-#Push again (just the network again)
-g <- pushNetwork("Test1",g,table=FALSE)`
-
-Case 2: Graph + Table
-	`#Create another iGraph
+    
+     #First create an iGraph
+     g <- graph.ring(45)
+     
+     #Now we will push just the network to Cytoscape
+     g <- pushNetwork("Test1",g,table=FALSE)
+     
+     #Lets modify the graph a bit`
+     g <- g - vertex(5)`
+     g <- g + vertex(45)
+     g <- g + edge(45,4)
+     
+     #Push again (just the network again)
+     g <- pushNetwork("Test1",g,table=FALSE)
+     
+###Case 2: Graph + Table
+	#Create another iGraph
 	g <- graph.ring(32)
 
 	#Add some attributes
@@ -45,10 +45,10 @@ Case 2: Graph + Table
 	g <- g + edge(32,4)
 
 	#And one more push
-	g <- pushNetwork("Test2",g)`
+	g <- pushNetwork("Test2",g)
 
-Case 3: Graph + Table Seperate
-	`#By default pushTables will push all three tables, ie. pushTables("NetName",g)
+###Case 3: Graph + Table Seperate
+	#By default pushTables will push all three tables, ie. pushTables("NetName",g)
 
 	#Create Graph
 	g <- graph.ring(32)
@@ -62,13 +62,12 @@ Case 3: Graph + Table Seperate
 	g <- pushNetwork("Test3",g,table=FALSE)
 
 	#Push the Network Table
-
 	pushTables("Test3",g,TRUE,FALSE,FALSE)
 
 	#Push the Node Table
 	pushTables("Test3",g,FALSE,TRUE,FALSE)
 
 	#Push the Edge Table
-	pushTables("Test3",g,FALSE,FALSE,TRUE)`
+	pushTables("Test3",g,FALSE,FALSE,TRUE)
 
-Case 4: Just a Table
+###Case 4: Just a Table
