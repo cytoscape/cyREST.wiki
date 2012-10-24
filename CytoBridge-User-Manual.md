@@ -11,8 +11,12 @@ To install the R code, you must download the R package from "...". Then run the 
 ## Quick Start Use Cases
 In case you are unfamiliar with iGraph in R this should get you started.
 
+**_Note: For any of these use cases, swapping out the iGraph g for a graphNEL g will work as well._**
+
 ###Case 1: Just the Graph
     
+Take note that when you push a graph to Cytoscape, it will be updated to maintain an extra id attribute for maintaining its link with Cytoscape. Therefore, if you plan on making any modifications to the graph and pushing it again at a later time it is imperative that you assign the return value of pushNetwork back to the graph itself, rather than just calling the function alone and throwing away its return value.
+
      #First create an iGraph
      g <- graph.ring(45)
      
@@ -71,3 +75,15 @@ In case you are unfamiliar with iGraph in R this should get you started.
 	pushTables("Test3",g,FALSE,FALSE,TRUE)
 
 ###Case 4: Just a Table
+It is also possible to just push a table independent of a network. To do this you must have the table in the form of a dataframe in R. The syntax is similar to that above. Here is a simple example:
+
+	#Create vectors for ages, heights, and names
+	age = c(1,2,5,7,3,8,3,2)
+	height = c(24,36,46,50,32,49,32,21)
+	name = c("Amy","Bert","Joe","Kayla","Melissa","John","Alex","Linda")
+	
+	#Create a dataframe for these vectors
+	people = data.frame(age=age, height=height, name=name)
+	
+	#Push the table represented by DataFrame people
+	pushTable("The People", people)
