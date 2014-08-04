@@ -15,7 +15,25 @@ The design principle of this REST API is simple: make programmer-friendly natura
 GET http://localhost:1234/v1/networks
   ``` 
 
+#### Create new objects in Cytoscape
+* Send network and its table as JSON
 
+  Network to be sent:
+  ```JSON
+{
+  "data": {
+    "name": "my network 1"
+  },
+  "elements": {
+    "nodes":[...],
+    "edges":[...]
+  }
+}
+  ```
+
+  ```
+POST http://localhost:1234/v1/networks
+  ```
 
 ## News
 *  August 4 2014: cy-rest module released as pre-alpha status.  This is for early adopters and we need your feedback!
