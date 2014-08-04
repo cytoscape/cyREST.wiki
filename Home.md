@@ -50,7 +50,8 @@ PUT http://localhost:1234/v1/networks/52
 
 ## Documentation
 
-* Full API ducumentation
+* [Full API documentation](REST-API-Document-V1)
+
 ## News
 *  August 4 2014: cy-rest module released as pre-alpha status.  This is for early adopters and we need your feedback!
 
