@@ -13,15 +13,34 @@ __This project is in pre-alpha status and we need your feedback to cover most of
 
 __cy-rest__ module provides a new way to control Cytoscape for users who regularly use data analysis platforms like [RStudio](http://www.rstudio.com/) or [IPython Notebook](http://ipython.org/notebook.html).  The module adds low-level access to Cytoscape public API via REST.  We applied modern RESTful API design principles and users perform [CRUD operations](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) on Cytoscape data objects: Network, Table, and Visual Style.
 
-### Examples
-The design principle of this REST API is simple: make programmer-friendly natural API.  These days, almost all popular web services including Google, Twitter, and Facebook have REST API.
+__The goal of this project is providing a new way to use Cytoscape in large data analysis and visualization workflows__.  
 
-#### Get data from Cytoscape
+### Examples
+The design principle of this REST API is simple: make programmer-friendly, easy-to-use API for advanced users.  These days, almost all popular web services including Google, Twitter, and Facebook have REST API.  They are following basic RESTful API design principles and once you learn one of them, it is relatively easy to learn others because they simply map their operations on data objects to basic HTTP operations, which are __Create (POST), Read (GET), Update (PUT), and Delete (DELETE)__. 
+
+* http://codeplanet.io/principles-good-restful-api-design/
+
+Cytoscape RESTful API module is following this design principle.  Operations on Cytoscape objects are mapped to CRUD.
+
+#### Get data from Cytoscape (GET)
 * Get all networks as JSON
 
   ```
 GET http://localhost:1234/v1/networks
   ``` 
+
+* Get Visual Style named _Directed_ as JSON
+
+  ```
+GET http://localhost:1234/v1/styles/Directed
+  ```
+
+* Apply _force-directed_ layout to network with SUID 53
+
+  ```
+GET http://localhost:1234/v1/apply/layouts/force-directed/53
+  ``` 
+
 
 #### Create new objects in Cytoscape
 * Send network and its table as JSON
