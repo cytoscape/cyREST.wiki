@@ -1,5 +1,8 @@
 # RESTful API for Cytoscape 3
 
+## We need your feedback!
+__This project is in pre-alpha status and we want yor feedback to cover most of your real-world use cases.  Please send us your comments about current API.__
+
 ## Introduction
 [Cytoscape](http://www.cytoscape.org/) is a de-facto standard platform for biological network analysis and visualization.  However, it is not limited to life science domain.  Cytoscape core is domain-independent and can be used as a general network visualization tool.  It is a Java desktop application designed for non-programmers who want to use it from GUI.
 
@@ -35,6 +38,19 @@ GET http://localhost:1234/v1/networks
 POST http://localhost:1234/v1/networks
   ```
 
+#### Update existing data
+* Add new nodes to existing network with SUID 52
+
+  ```
+PUT http://localhost:1234/v1/networks/52
+  ```
+
+#### Delete existing objects
+
+
+## Documentation
+
+* Full API ducumentation
 ## News
 *  August 4 2014: cy-rest module released as pre-alpha status.  This is for early adopters and we need your feedback!
 
