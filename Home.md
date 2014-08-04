@@ -1,10 +1,15 @@
 # RESTful API for Cytoscape 3
 
 ## We need your feedback!
-__This project is in pre-alpha status and we want yor feedback to cover most of your real-world use cases.  Please send us your comments about current API.__
+__This project is in pre-alpha status and we need your feedback to cover most of your real-world use cases.  Please send us your comments about current API design.__
 
 ## Introduction
+
+![](http://cl.ly/Ws4x/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202014-08-01%2015.48.10.png)
+
 [Cytoscape](http://www.cytoscape.org/) is a de-facto standard platform for biological network analysis and visualization.  However, it is not limited to life science domain.  Cytoscape core is domain-independent and can be used as a general network visualization tool.  It is a Java desktop application designed for non-programmers who want to use it from GUI.
+
+![ipython-sample1](http://cl.ly/Wfcn/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202014-07-21%209.09.53.png)
 
 __cy-rest__ module provides a new way to control Cytoscape for users who regularly use data analysis platforms like [RStudio](http://www.rstudio.com/) or [IPython Notebook](http://ipython.org/notebook.html).  The module adds low-level access to Cytoscape public API via REST.  We applied modern RESTful API design principles and users perform [CRUD operations](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) on Cytoscape data objects: Network, Table, and Visual Style.
 
