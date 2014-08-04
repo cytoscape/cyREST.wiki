@@ -38,6 +38,14 @@ GET http://localhost:1234/v1/networks
 GET http://localhost:1234/v1/styles/Directed
   ```
 
+* Get Visual Style named _Directed_ as JSON
+
+  ```
+GET http://localhost:1234/v1/styles/Directed
+  ```
+
+
+
 * Apply _force-directed_ layout to network with SUID 53
 
   ```
@@ -85,6 +93,11 @@ DELETE http://localhost:1234/v1/networks
 DELETE http://localhost:1234/v1/networks/52
   ```
 
+* Delete a node with SUID 1200
+
+  ```
+DELETE http://localhost:1234/v1/networks/52/nodes/1200
+  ```
 
 ## Documentation
 
