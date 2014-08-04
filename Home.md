@@ -24,13 +24,13 @@ GET http://localhost:1234/v1/networks
   Network to be sent:
   ```JSON
 {
-  "data": {
-    "name": "my network 1"
-  },
-  "elements": {
-    "nodes":[...],
-    "edges":[...]
-  }
+    "data": {
+      "name": "my network 1"
+    },
+    "elements": {
+      "nodes":[...],
+      "edges":[...]
+    }
 }
   ```
 
