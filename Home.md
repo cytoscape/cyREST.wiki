@@ -10,6 +10,7 @@ The design principle of this REST API is simple: make programmer-friendly natura
 
 #### Get data from Cytoscape
 * Get all networks as JSON
+
   ```
 GET http://localhost:1234/v1/networks
   ``` 
