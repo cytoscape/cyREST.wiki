@@ -66,4 +66,5 @@ Please send us your questions and comments to our mailing list:
 ## Documentation
 
 ## License
-
+* Source Code: [The MIT license](http://opensource.org/licenses/MIT)
+* Documentation: [CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/)
