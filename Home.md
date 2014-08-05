@@ -106,10 +106,12 @@ DELETE http://localhost:1234/v1/networks/52/nodes/1200
 ### Platform Specific Examples
 Although this REST API module is platform-independent, we officially test API with Python and R.
 
+* [Python Examples as IPython Notebooks](Python-Examples)
+* [R Examples](R-Examples)
 
 
 ## News
-*  August 4 2014: cy-rest module released as pre-alpha status.  This is for early adopters and we need your feedback!
+*  August 5 2014: cy-rest module released as pre-alpha status.  This is for early adopters and we need your feedback!
 
 ### Questions?
 Please send us your questions and comments to our mailing list:
