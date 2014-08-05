@@ -106,13 +106,7 @@ DELETE http://localhost:1234/v1/networks/52/nodes/1200
 ### Platform Specific Examples
 Although this REST API module is platform-independent, we officially test API with Python and R.
 
-#### Python Examples (as IPython Notebook)
-* Basic
-  * Create networks and visualize 
-* Advanced
-  * Automatically generate custom Style for time-series data on KEGG pathway 
-  * Embed cytoscape.js widget in IPython Notebook
-  * Working with GraphLab
+
 
 ## News
 *  August 4 2014: cy-rest module released as pre-alpha status.  This is for early adopters and we need your feedback!
