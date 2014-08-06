@@ -24,6 +24,7 @@ If you have similar problems, this is the tool for you.  This __cy-rest__ module
 
 ### Target Users
 
+
 ![ipython-sample1](http://cl.ly/Wfcn/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202014-07-21%209.09.53.png)
 
 __cy-rest__ module provides a new way to control Cytoscape for users who regularly use data analysis platforms like [RStudio](http://www.rstudio.com/) or [IPython Notebook](http://ipython.org/notebook.html).  The module adds low-level access to Cytoscape public API via REST.  Therefore, to use this module, you need to know at least one programming language.  However, we are going to provide many code snippets (examples) to help beginners.  The API itself is language-independent and you can use any languages including Perl, Lisp, or C.  But in data analysis community, R and Python are two most popular languages and we will provide examples and snippets written in those two.  
@@ -37,7 +38,7 @@ The goal of this project is providing a __complete set of low-level API to acces
 
 ![](http://cl.ly/WvxY/cytoscape-ci.png)
 
-This module will be a part of our larger future plan, called Cytoscape Cyberinfrastructure (CI).  Cytoscape will be a part of larger, scalable workflow.
+This module will be a part of our larger future plan, called Cytoscape Cyberinfrastructure (CI).  Cytoscape will be a part of larger, scalable workflows.
 
 
 #### We Need Your Feedback!
@@ -87,13 +88,13 @@ GET http://localhost:1234/v1/apply/layouts/force-directed/53
   Network to be sent:
   ```JSON
 {
-    "data": {
-      "name": "my network 1"
-    },
-    "elements": {
-      "nodes":[...],
-      "edges":[...]
-    }
+      "data": {
+            "name": "my network 1"
+      },
+      "elements": {
+            "nodes":[...],
+            "edges":[...]
+      }
 }
   ```
 
