@@ -1,20 +1,7 @@
 # RESTful API for Cytoscape 3
 
-## Download & Install
-
-* Current build is available [here](https://github.com/keiono/cy-rest/releases/latest)
-* Install the JAR file from __Apps-->App Manager-->Install from File...__
-    * Or, directly copy the JAR file into __~/CytoscapeConfiguration/3/apps/installed/__ directory
-* Default port number is __1234__.  To change this, set ```port.number``` property and restart Cytoscape.
-* Try to access the following URL:
-
-    ```
-http://localhost:1234/v1/version
-    ```
-
-
-## What is This?
-
+## News
+*  August 5 2014: cy-rest module released as pre-alpha status.  This is for early adopters and we need your feedback!
 
 ## We need your feedback!
 __This project is in pre-alpha status and we need your feedback to cover most of your real-world use cases.  Please send us your comments about current API design.__
@@ -117,6 +104,28 @@ DELETE http://localhost:1234/v1/networks/52/nodes/1200
 
 ## Documentation
 
+### Quick Start Guide
+
+* Current build is available [here](https://github.com/keiono/cy-rest/releases/latest)
+* Install the JAR file from __Apps-->App Manager-->Install from File...__
+    * Or, directly copy the JAR file into __~/CytoscapeConfiguration/3/apps/installed/__ directory
+* Default port number is __1234__.  To change this, set ```port.number``` property and restart Cytoscape.
+* Try to access the following URL:
+
+    ```
+http://localhost:1234/v1/version
+    ```
+
+* If you can see the version numbers, you are ready to go!
+
+    ```JSON
+{
+        "apiVersion": "1.0.0",
+        "cytoscapeVersion": "3.1.1"
+}
+```
+
+
 * [Full API documentation](REST-API-Document-V1)
 
 ### Platform Specific Examples
@@ -126,8 +135,6 @@ Although this REST API module is platform-independent, we officially test API wi
 * [R Examples](R-Examples)
 
 
-## News
-*  August 5 2014: cy-rest module released as pre-alpha status.  This is for early adopters and we need your feedback!
 
 ### Questions?
 Please send us your questions and comments to our mailing list:
