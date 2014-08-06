@@ -1,5 +1,12 @@
 # RESTful API for Cytoscape 3
 
+## Download
+
+* Current build is available [here](https://github.com/keiono/cy-rest/releases/latest)
+
+## What is This?
+
+
 ## We need your feedback!
 __This project is in pre-alpha status and we need your feedback to cover most of your real-world use cases.  Please send us your comments about current API design.__
 
