@@ -1,8 +1,17 @@
 # RESTful API for Cytoscape 3
 
-## Download
+## Download & Install
 
 * Current build is available [here](https://github.com/keiono/cy-rest/releases/latest)
+* Install the JAR file from __Apps-->App Manager-->Install from File...__
+    * Or, directly copy the JAR file into __~/CytoscapeConfiguration/3/apps/installed/__ directory
+* Default port number is __1234__.  To change this, set ```port.number``` property and restart Cytoscape.
+* Try to access the following URL:
+
+    ```
+http://localhost:1234/v1/version
+    ```
+
 
 ## What is This?
 
