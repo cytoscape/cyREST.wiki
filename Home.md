@@ -33,6 +33,13 @@ We applied modern RESTful API design principles and users perform [CRUD operatio
 
 The goal of this project is providing a __complete set of low-level API to access Cytoscape data objects programmatically from virtually all programming languages__.  Now advanced users have new way to use Cytoscape in large data analysis and visualization workflows and they do not have to click the icons hundreds of times!  
 
+#### Long-Term Goal: Cytoscape CI
+
+![](http://cl.ly/WvxY/cytoscape-ci.png)
+
+This module will be a part of our larger future plan, called Cytoscape Cyberinfrastructure (CI).  Cytoscape will be a part of larger, scalable workflow.
+
+
 #### We Need Your Feedback!
 __This project is in pre-alpha status and we need your feedback to cover most of your real-world use cases.  Please send us your comments about current API design.__
 
