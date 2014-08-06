@@ -5,7 +5,7 @@
 
 ## Introduction
 
-![](http://cl.ly/Ws4x/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202014-08-01%2015.48.10.png)
+[](http://cl.ly/WvA4/cytoscape-R-igraph-sample.png)
 
 [Cytoscape](http://www.cytoscape.org/) is a de-facto standard platform for biological network analysis and visualization.  However, it is not limited to life science domain.  Cytoscape core is domain-independent and can be used as a general network visualization tool.  It is a Java desktop application designed for non-programmers who want to use it from GUI.
 
