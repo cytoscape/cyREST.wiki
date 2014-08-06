@@ -5,12 +5,23 @@
 
 ## Introduction
 
-
 ![R+Cytoscape](http://cl.ly/WvA4/cytoscape-R-igraph-sample.png)
 
 (High-res version is available [here](http://cl.ly/WvA4/cytoscape-R-igraph-sample.png))
 
+### Background
 [Cytoscape](http://www.cytoscape.org/) is a de-facto standard platform for biological network analysis and visualization.  However, it is not limited to life science domain.  Cytoscape core is domain-independent and can be used as a general network visualization tool.  It is a Java desktop application designed for non-programmers who want to use it from GUI.
+
+### Motivation
+If you are an advanced Cytoscape user, you may have the following problems:
+
+* _I want to load 100+ networks from multiple data sources and visualize them with dynamically generated Visual Styles in Cytoscape.  How can I do that?_
+* _I have my custom network module finder written in Python.  I want to send the results directly to Cytoscape from my IPython Notebook session._
+* _I usually analyze my data sets with igraph in R.  Is it possible to visualize my results in Cytoscape directly from my igraph object?_
+* _Cytoscape Session File is great way to keep my analysis and visualization results, but I want to keep reproducible workflow to apply the same protocol to other data sets._
+
+If you have similar problems, this is the tool for you.
+
 
 ![ipython-sample1](http://cl.ly/Wfcn/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202014-07-21%209.09.53.png)
 
