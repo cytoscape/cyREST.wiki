@@ -1,10 +1,7 @@
 # RESTful API for Cytoscape 3
 
 ## News
-*  August 5 2014: cy-rest module released as pre-alpha status.  This is for early adopters and we need your feedback!
-
-## We need your feedback!
-__This project is in pre-alpha status and we need your feedback to cover most of your real-world use cases.  Please send us your comments about current API design.__
+*  __8/5/2014__: cy-rest module pre-alpha version [released](https://github.com/keiono/cy-rest/releases/latest) for evaluation.  This is for early adopters and we need your feedback!
 
 ## Introduction
 
@@ -17,6 +14,9 @@ __This project is in pre-alpha status and we need your feedback to cover most of
 __cy-rest__ module provides a new way to control Cytoscape for users who regularly use data analysis platforms like [RStudio](http://www.rstudio.com/) or [IPython Notebook](http://ipython.org/notebook.html).  The module adds low-level access to Cytoscape public API via REST.  We applied modern RESTful API design principles and users perform [CRUD operations](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) on Cytoscape data objects: Network, Table, and Visual Style.
 
 The goal of this project is providing a __complete set of low-level API to access Cytoscape data objects programmatically from virtually all programming languages__.  Now advanced users have new way to use Cytoscape in large data analysis and visualization workflows and they do not have to click the icons hundreds of times!  
+
+### We Need Your Feedback!
+__This project is in pre-alpha status and we need your feedback to cover most of your real-world use cases.  Please send us your comments about current API design.__
 
 
 ## Examples
