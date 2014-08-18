@@ -3,6 +3,8 @@
 ## News
 *  __8/5/2014__: cy-rest module pre-alpha version [released](https://github.com/keiono/cy-rest/releases/latest) for evaluation.  This is for early adopters and we need your feedback!
 
+* __Java 7 is required for this App__.  If you are a Mac user, you need to install Java 7 first. 
+
 ## Introduction
 
 ![R+Cytoscape](http://cl.ly/WvA4/cytoscape-R-igraph-sample.png)
