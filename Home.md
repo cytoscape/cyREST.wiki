@@ -1,6 +1,8 @@
 # RESTful API for Cytoscape 3
 
 ## News
+*  __9/5/2014__: cy-rest module alpha version [released](https://github.com/keiono/cy-rest/releases/latest).  __This version includes some breaking changes and old R/Python samples may not work__.  I'll update them shortly.  Also, some more details has been added to the [REST API document]().
+
 *  __8/5/2014__: cy-rest module pre-alpha version [released](https://github.com/keiono/cy-rest/releases/latest) for evaluation.  This is for early adopters and we need your feedback!
 
 * __Java 7 is required for this App__.  If you are a Mac user, you need to install Java 7 first. 
@@ -141,15 +143,21 @@ DELETE http://localhost:1234/v1/networks/52/nodes/1200
 * Try to access the following URL:
 
     ```
-http://localhost:1234/v1/version
+http://localhost:1234/v1
     ```
 
-* If you can see the version numbers, you are ready to go!
+* If you can see the server status, you are ready to go!
 
-    ```JSON
+```JSON
 {
-        "apiVersion": "1.0.0",
-        "cytoscapeVersion": "3.1.1"
+  apiVersion: "v1"
+  numberOfCores: 8
+  -memoryStatus: {
+    usedMemory: 302
+    freeMemory: 322
+    totalMemory: 625
+    maxMemory: 28217
+  }
 }
 ```
 
