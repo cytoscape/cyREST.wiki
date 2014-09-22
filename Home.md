@@ -1,13 +1,16 @@
 # RESTful API for Cytoscape 3
 
 ## News
-*  __9/5/2014__: cy-rest module alpha version [released](https://github.com/keiono/cy-rest/releases/latest).  __This version includes some breaking changes and old R/Python samples may not work__.  I'll update them shortly.  Also, some more details has been added to the [REST API document](http://keiono.github.io/cy-rest/).
+* __9/22/2014__: 0.9.0-beta released.  This is the feature-freeze version.
+* __9/5/2014__: cy-rest module alpha version [released](https://github.com/keiono/cy-rest/releases/latest).  __This version includes some breaking changes and old R/Python samples may not work__.  I'll update them shortly.  Also, some more details has been added to the [REST API document](http://keiono.github.io/cy-rest/).
 
 *  __8/5/2014__: cy-rest module pre-alpha version [released](https://github.com/keiono/cy-rest/releases/latest) for evaluation.  This is for early adopters and we need your feedback!
 
 * __Java 7 is required for this App__.  If you are a Mac user, you need to install Java 7 first. 
 
 ## Introduction
+
+![](http://cl.ly/Xemf/networkx_cytoscape.png)
 
 ![R+Cytoscape](http://cl.ly/WvA4/cytoscape-R-igraph-sample.png)
 
