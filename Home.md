@@ -173,8 +173,8 @@ http://localhost:1234/v1
 Although this REST API module is platform-independent, we officially test API with Python and R.
 
 * [Python Examples as IPython Notebooks](Python-Examples)
+    * [You can use IPython Notebook Viewer to see these examples](http://nbviewer.ipython.org/github/idekerlab/cy-rest-python/blob/develop/basic/CytoscapeREST_Basic2.ipynb)
 * [R Examples](R-Examples)
-
 
 
 ### Questions?
