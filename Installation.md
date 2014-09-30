@@ -46,3 +46,24 @@ mvn clean install
 ```
 
 This creates new JAR file in _target_ directory.  Then, follow the instruction in _From JAR File_ section of this document. 
+
+### Test Your Installation
+1. Make sure you can see the App from App Manager:
+![](http://cl.ly/XoBF/cyrest_installed.png)
+1. From your web browser, access the following URL:
+```
+http://localhost:1234/v1
+```
+1. If you get the status message, you are ready to use cyREST!
+```
+{
+    apiVersion: "v1"
+    numberOfCores: 8
+    -memoryStatus: {
+        usedMemory: 532
+        freeMemory: 1430
+        totalMemory: 1963
+        maxMemory: 28217
+    }
+}
+```
