@@ -1,7 +1,10 @@
 ## Background
+
+![](http://cl.ly/Xk5o/cytoscape-flat-logo-orange-100.png)
+
 [Cytoscape](http://www.cytoscape.org/) is a de-facto standard platform for biological network analysis and visualization, and its core is domain-independent.  Users can use Cytoscape as a general network visualization tool for all problem domains.  It is a Java desktop application designed for non-programmers who want to use it from intuitive GUI.
 
-## Motivation: Why CyREST?
+## Motivation: Why cyREST?
 If you are an advanced Cytoscape user, eventually you encounter problems like the following:
 
 * _I want to load 100+ networks from multiple data sources and visualize them with dynamically generated Visual Styles in Cytoscape.  How can I do that?_
@@ -30,4 +33,4 @@ This module will be a part of our larger future plan, called Cytoscape Cyberinfr
 
 
 ### We Need Your Feedback!
-__This project is in beta status and we need your feedback to cover most of your real-world use cases.  Please send us your comments about current API design.__
+__This project is in beta status and we need your feedback to cover most of your real-world use cases.  Please send us your comments about current API design.__  Please send your questions to our mailing list or directly to me (kono at ucsd edu).
