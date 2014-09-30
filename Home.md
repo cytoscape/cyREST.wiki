@@ -9,7 +9,7 @@
 
 ## Contents
 
-* [Introduction: What is cyREST?](/wiki/Introduction)
+* [Introduction: What is cyREST?](../wiki/Introduction)
 * []()
 
 ## Introduction
