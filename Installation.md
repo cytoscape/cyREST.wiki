@@ -26,7 +26,9 @@ cyREST provides a platform-independent API to access Cytoscape.  This means you 
 * [node-rest-client](https://github.com/aacerox/node-rest-client)
 
 
-### Installation
+----
+
+## Installation
 
 #### From JAR File
 * Download [latest version as JAR file](https://github.com/keiono/cy-rest/releases).
@@ -44,4 +46,3 @@ mvn clean install
 ```
 
 This creates new JAR file in _target_ directory.  Then, follow the instruction in _From JAR File_ section of this document. 
-
