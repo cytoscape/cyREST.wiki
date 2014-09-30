@@ -30,4 +30,4 @@ This module will be a part of our larger future plan, called Cytoscape Cyberinfr
 
 
 ### We Need Your Feedback!
-__This project is in pre-alpha status and we need your feedback to cover most of your real-world use cases.  Please send us your comments about current API design.__
+__This project is in beta status and we need your feedback to cover most of your real-world use cases.  Please send us your comments about current API design.__
