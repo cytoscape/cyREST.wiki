@@ -1,28 +1,30 @@
-# RESTful API for Cytoscape 3
+# cyREST: RESTful API for Cytoscape
 
 ## News
-* __9/22/2014__: 0.9.0-beta released.  This is the feature-freeze version.
+* __9/22/2014__: [0.9.0-beta released](https://github.com/keiono/cy-rest/releases/tag/0.9.0-beta).  This is the feature-freeze version.
 * __9/5/2014__: cy-rest module alpha version [released](https://github.com/keiono/cy-rest/releases/latest).  __This version includes some breaking changes and old R/Python samples may not work__.  I'll update them shortly.  Also, some more details has been added to the [REST API document](http://keiono.github.io/cy-rest/).
-
 *  __8/5/2014__: cy-rest module pre-alpha version [released](https://github.com/keiono/cy-rest/releases/latest) for evaluation.  This is for early adopters and we need your feedback!
 
-### Important Note
-* __Java 7 is required for this App__.  If you are a Mac user, you need to install Java 7 first.
-* Some of the features are available only for Cytoscape 3.2 and later.
+----
+
+## Contents
+
+* [Introduction: What is cyREST?]()
+* []()
 
 ## Introduction
 
-![](http://cl.ly/Xemf/networkx_cytoscape.png)
-
 ![R+Cytoscape](http://cl.ly/WvA4/cytoscape-R-igraph-sample.png)
-
 (High-res version is available [here](http://cl.ly/WvA4/cytoscape-R-igraph-sample.png))
 
-### Background
-[Cytoscape](http://www.cytoscape.org/) is a de-facto standard platform for biological network analysis and visualization.  However, Cytoscape core is domain-independent and can be used as a general network visualization tool for all problem domains.  It is a Java desktop application designed for non-programmers who want to use it from intuitive GUI.
+![](http://cl.ly/Xemf/networkx_cytoscape.png)
 
-### Motivation
-If you are an advanced Cytoscape user, you may have the following problems:
+
+### Background
+[Cytoscape](http://www.cytoscape.org/) is a de-facto standard platform for biological network analysis and visualization, and its core is domain-independent.  Users can use Cytoscape as a general network visualization tool for all problem domains.  It is a Java desktop application designed for non-programmers who want to use it from intuitive GUI.
+
+### Motivation: Why CyREST?
+If you are an advanced Cytoscape user, eventually you encounter problems like the following:
 
 * _I want to load 100+ networks from multiple data sources and visualize them with dynamically generated Visual Styles in Cytoscape.  How can I do that?_
 * _I have my custom network module finder written in Python.  I want to send the results directly to Cytoscape from my IPython Notebook session._
@@ -31,8 +33,10 @@ If you are an advanced Cytoscape user, you may have the following problems:
 
 If you have similar problems, this is the tool for you.  This __cy-rest__ module is designed to use Cytoscape programmatically from other standard tools, such as IPython Notebook, RStudio, or MATLAB, to keep your workflows as executable scripts.  Also, you do not have to learn new languages or DSLs to use this feature.  It is just a collection of simple RESTful API and is language-independent.  You can use your favorite programming languages to automate your workflow with Cytoscape.
 
-### Target Users
 
+----
+
+### Target Users
 
 ![ipython-sample1](http://cl.ly/Wfcn/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202014-07-21%209.09.53.png)
 
@@ -52,6 +56,13 @@ This module will be a part of our larger future plan, called Cytoscape Cyberinfr
 
 #### We Need Your Feedback!
 __This project is in pre-alpha status and we need your feedback to cover most of your real-world use cases.  Please send us your comments about current API design.__
+
+
+
+### Important Note
+* __Java 7 is required for this App__.  If you are a Mac user, you need to install Java 7 first.
+* Some of the features are available only for Cytoscape 3.2 and later.
+
 
 
 ## Examples
