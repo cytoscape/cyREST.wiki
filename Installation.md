@@ -14,23 +14,34 @@ cyREST provides a platform-independent API to access Cytoscape.  This means you 
 
 #### Command Line Tools
 * [curl](http://curl.haxx.se/)
+* [resty](https://github.com/micha/resty)
 
 #### For Python
+* [Requests: HTTP for Humans](http://docs.python-requests.org/en/latest/)
 
 #### For R
+* [RCurl: General network (HTTP/FTP/...) client interface for R](http://cran.r-project.org/web/packages/RCurl/index.html)
 
 #### For Node.js
-
+* [node-rest-client](https://github.com/aacerox/node-rest-client)
 
 
 ### Installation
 
+#### From JAR File
+* Download [latest version as JAR file](https://github.com/keiono/cy-rest/releases).
+* __Apps &rarr; App Manager &rarr;__ and click __Install from file...__
+* Select the JAR file you download
+
 #### From Cytoscape App Store
-Once 0.9.0 release is available, 
+Once 0.9.0 release is available, cyREST can be installed directly from [Cytoscape App Store](http://apps.cytoscape.org/).
 
 #### From Source Code
 ```
-git clone 
+git clone https://github.com/keiono/cy-rest.git
 cd cy-rest
-
+mvn clean install
 ```
+
+This creates new JAR file in _target_ directory.  Then, follow the instruction in _From JAR File_ section of this document. 
+
