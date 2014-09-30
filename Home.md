@@ -16,21 +16,15 @@
 * [Introduction: What is cyREST?](../wiki/Introduction)
 * [Installation](../wiki/Installation)
 * [Quick Start Guide](../wiki/Quick-Start-Guide)
+* Examples for specific platform:
+    * [Python](Python-Examples)
+    * [R](R-Examples)
+    * [JavaScript](): Not ready yet...
 
+----
 
-### Platform Specific Examples
-Although this REST API module is platform-independent, we officially test API with Python and R.
-
-* [Python Examples as IPython Notebooks](Python-Examples)
-    * [You can use IPython Notebook Viewer to see these examples](http://nbviewer.ipython.org/github/idekerlab/cy-rest-python/blob/develop/basic/CytoscapeREST_Basic2.ipynb)
-* [R Examples](R-Examples)
-
-
-### Questions?
-Please send us your questions and comments to our mailing list:
-
-* https://groups.google.com/forum/#!forum/cytoscape-discuss
-
+## Questions?
+Please send us your questions and comments to our [mailing list](https://groups.google.com/forum/#!forum/cytoscape-discuss).
 
 ## License
 * Source Code: [The MIT license](http://opensource.org/licenses/MIT)
