@@ -1,4 +1,6 @@
-## cyREST: RESTful API for Cytoscape
+![](http://cl.ly/XohP/logo300.png)
+
+# cyREST: RESTful API for Cytoscape
 __A new way to access Cytoscape for advanced users__
 
 ## News
@@ -8,10 +10,10 @@ __A new way to access Cytoscape for advanced users__
 *  __8/5/2014__: cy-rest module pre-alpha version [released](https://github.com/keiono/cy-rest/releases/latest) for evaluation.  This is for early adopters and we need your feedback!
 
 ![R+Cytoscape](http://cl.ly/WvA4/cytoscape-R-igraph-sample.png)
-(High-res version is available [here](http://cl.ly/WvA4/cytoscape-R-igraph-sample.png))
+[High-res version](http://cl.ly/WvA4/cytoscape-R-igraph-sample.png)
 
 ![](http://cl.ly/Xemf/networkx_cytoscape.png)
-([High-res version](http://cl.ly/Xemf/networkx_cytoscape.png))
+[High-res version](http://cl.ly/Xemf/networkx_cytoscape.png)
 
 ## Table of Contents
 
