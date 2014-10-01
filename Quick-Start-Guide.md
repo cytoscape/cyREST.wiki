@@ -82,32 +82,5 @@ DELETE http://localhost:1234/v1/networks/52/nodes/1200
   ```
 
 
-### Quick Start Guide
-
-* Current build is available [here](https://github.com/keiono/cy-rest/releases/latest)
-* Install the JAR file from __Apps-->App Manager-->Install from File...__
-    * Or, directly copy the JAR file into __~/CytoscapeConfiguration/3/apps/installed/__ directory
-* Default port number is __1234__.  To change this, set ```port.number``` property and restart Cytoscape.
-* Try to access the following URL:
-
-    ```
-http://localhost:1234/v1
-    ```
-
-* If you can see the server status, you are ready to go!
-
-```JSON
-{
-  apiVersion: "v1"
-  numberOfCores: 8
-  -memoryStatus: {
-    usedMemory: 302
-    freeMemory: 322
-    totalMemory: 625
-    maxMemory: 28217
-  }
-}
-```
-
-
-* [Full API documentation](REST-API-Document-V1)
+## Complete API Documentation
+* [Cytoscpae REST API v1 documentation](REST-API-Document-V1)
