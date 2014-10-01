@@ -1,12 +1,10 @@
+![](http://www.r-project.org/Rlogo.jpg)
+
 ## Example Workflows in R
+Now R examples are available at separate repository:
 
-R examples will be maintained here:
+* https://github.com/idekerlab/cy-rest-R
 
-https://github.com/idekerlab/cy-rest-R
+![](http://www.r-project.org/conferences/useR-2011/pics/logo_rstudio.jpg)
 
-
-#### R Examples
-* Basics
-  * Generate networks in igraph and visualize it in Cytoscape
-* Advanced
-  * Community detection and automatic visualization in Cytoscape
+Examples are available as [R Markdown](http://rmarkdown.rstudio.com/) documents, and we recommend to use [RStudio](http://www.rstudio.com/) to try these.
