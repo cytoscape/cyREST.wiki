@@ -1,6 +1,6 @@
 ## Background
 
-![](http://cl.ly/Xk5o/cytoscape-flat-logo-orange-100.png)
+![](http://cl.ly/XohP/logo300.png)
 
 [Cytoscape](http://www.cytoscape.org/) is a de-facto standard platform for biological network analysis and visualization, and its core is domain-independent.  Users can use Cytoscape as a general network visualization tool for all problem domains.  It is a Java desktop application designed for non-programmers who want to use it from intuitive GUI.
 
