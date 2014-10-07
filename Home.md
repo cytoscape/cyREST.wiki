@@ -1,9 +1,10 @@
 ![](http://cl.ly/XohP/logo300.png)
 
 # cyREST: RESTful API for Cytoscape
-__A new way to access Cytoscape for advanced users__
+__A new way to access Cytoscape from your favorite tools__
 
 ## News
+* __10/6/2014__: 0.9.0 released!  It is available from [App Store](http://apps.cytoscape.org/apps/cyrest).
 * __9/30/2014__: User documents and examples have been updated!
 * __9/22/2014__: [0.9.0-beta released](https://github.com/keiono/cy-rest/releases/tag/0.9.0-beta).  This is the feature-freeze version.
 * __9/5/2014__: cy-rest module alpha version [released](https://github.com/keiono/cy-rest/releases/latest).  __This version includes some breaking changes and old R/Python samples may not work__.  I'll update them shortly.  Also, some more details has been added to the [REST API document](http://keiono.github.io/cy-rest/).
@@ -17,13 +18,13 @@ __A new way to access Cytoscape for advanced users__
 
 ## Table of Contents
 
-* [Introduction: What is cyREST?](../wiki/Introduction)
-* [Installation](../wiki/Installation)
-* [Quick Start Guide](../wiki/Quick-Start-Guide)
+* [Introduction: What is cyREST?](Introduction)
+* [Installation](Installation)
+* [Quick Start Guide](Quick-Start-Guide)
 * Examples for specific platform:
     * [Python](Python-Examples)
     * [R](R-Examples)
-    * [JavaScript](): Not ready yet...
+    * [JavaScript (Node.js)](https://github.com/idekerlab/cy-rest-node)
 * [Complete API Documentation](http://keiono.github.io/cy-rest/)
 * [Roadmap](Roadmap)
 
