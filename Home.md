@@ -4,6 +4,7 @@
 __A new way to access Cytoscape from your favorite tools__
 
 ## News
+* __10/6/2014__: 0.9.3 released.  This version has new Session API.
 * __10/6/2014__: 0.9.0 released!  It is available from [App Store](http://apps.cytoscape.org/apps/cyrest).
 * __9/30/2014__: User documents and examples have been updated!
 * __9/22/2014__: [0.9.0-beta released](https://github.com/keiono/cy-rest/releases/tag/0.9.0-beta).  This is the feature-freeze version.
