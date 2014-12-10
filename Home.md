@@ -8,7 +8,8 @@ __A new way to access Cytoscape from your favorite tools__
 * __10/14/2014__: 0.9.3 released.  This version has new Session API.
 * __10/6/2014__: 0.9.0 released!  It is available from [App Store](http://apps.cytoscape.org/apps/cyrest).
 
-- [News Archive](News-Archive)
+
+[News Archive](News-Archive)
 
 ## Quick Introduction
 **With cyREST, you can:**
