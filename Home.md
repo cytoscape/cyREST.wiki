@@ -12,7 +12,7 @@ __A new way to access Cytoscape from your favorite tools__
 *  __8/5/2014__: cy-rest module pre-alpha version [released](https://github.com/keiono/cy-rest/releases/latest) for evaluation.  This is for early adopters and we need your feedback!
 
 ## Quick Introduction
-With cyREST, you can:
+**With cyREST, you can:**
 * Exchange data between Cytoscape and [IPython Notebook](http://ipython.org/notebook.html)
 * Directly visualize network data stored as [igraph](http://igraph.org/redirect.html) object in R session
 * Script your workflow in your favorite programming languages
