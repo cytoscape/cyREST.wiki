@@ -22,7 +22,7 @@ The nightly build of Cytoscape supports Java 8.  If you want to use cyREST with 
 That's it!
 
 #### From JAR File
-1. Download [latest version as JAR file](https://github.com/keiono/cy-rest/releases).
+1. Download [latest version as JAR file](https://github.com/idekerlab/cyREST/releases).
 1. __Apps &rarr; App Manager &rarr;__ and click __Install from file...__
 1. Select the JAR file you just downloaded
 
