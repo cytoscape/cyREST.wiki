@@ -29,7 +29,7 @@ __A new way to access Cytoscape from your favorite tools__
 #### [Installation](Installation-Guide)
 #### [Quick Start Guide](Quick-Start-Guide)
 #### User Guide for Popular Programming Languages
-* [Python](Python-Examples)
+* [Python](Guide-for-Python-Users)
 * [R](R-Examples)
 * [JavaScript (Node.js)](https://github.com/idekerlab/cy-rest-node)
 * (More coming soon...)
