@@ -1,11 +1,16 @@
 ![](https://www.python.org/static/community_logos/python-logo-master-v3-TM-flattened.png)
 
+## Introduction
+[Python](https://www.python.org/) is one of the most popular programming languages, especially in scientific computing and data analysis.  By using Python with cyREST, you can access both of powerful Cytoscape visualization functions and Python's wide variety of data analysis libraries.
+
 ## Python Examples as IPython Notebook
-[IPython Notebook]() is a great tool for data exploration.  We use it for all Python examples and they are available at separate repository:
+[IPython Notebook](http://ipython.org/notebook.html) is a great tool for data exploration.  All of our Python workflow examples are available as IPython Notebooks.  They are available at separate GitHub repository:
 
 * https://github.com/idekerlab/cy-rest-python
 
-Simply clone & cd to the repository and type:
+### How to Use the Examples
+1. Clone the repository: ```git clone https://github.com/idekerlab/cy-rest-python```
+1. Change directory: ```cd cy-rest-python```
 
 ```
 ipython notebook
