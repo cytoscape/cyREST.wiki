@@ -33,9 +33,8 @@ __A new way to access Cytoscape from your favorite tools__
 * [R](R-Examples)
 * [JavaScript (Node.js)](https://github.com/idekerlab/cy-rest-node)
 
-#### [Complete API Documentation](http://keiono.github.io/cy-rest/)
+#### [Complete REST API Documentation V1](http://keiono.github.io/cy-rest/)
 #### [Roadmap](Roadmap)
-
 ----
 
 ## Questions?
