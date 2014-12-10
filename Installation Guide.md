@@ -28,8 +28,8 @@ That's it!
 
 #### From Source Code
 ```
-git clone https://github.com/keiono/cy-rest.git
-cd cy-rest
+git clone https://github.com/idekerlab/cyREST.git
+cd cyREST
 mvn clean install
 ```
 
