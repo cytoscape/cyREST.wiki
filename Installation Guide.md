@@ -71,6 +71,8 @@ By default, cyREST opens port _**1234**_.  This can be changed by editing Cytosc
 1. Restart Cytoscape
 1. Access the port (e.g. http://localhost:8080/v1) and make sure cyREST opens the specified port
 
+----
+
 ## REST Clients
 cyREST provides a platform-independent API to access Cytoscape.  This means you can use any programming languages and tools to access its API.  Here is a list of popular clients:
 
