@@ -26,7 +26,7 @@ __A new way to access Cytoscape from your favorite tools__
 ## Table of Contents
 
 * [Introduction: What is cyREST?](Introduction)
-* [Installation](Installation)
+* [Installation](Installation-Guide)
 * [Quick Start Guide](Quick-Start-Guide)
 * Examples for specific platform:
     * [Python](Python-Examples)
