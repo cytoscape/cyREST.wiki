@@ -9,11 +9,9 @@
 * https://github.com/idekerlab/cy-rest-python
 
 ### How to Use the Examples
+1. Make sure your machine already has Python and related libraries, such as ipython, numpy, scipy, pandas, etc.
+1. Start Cytoscape (cyREST should be installed!)
 1. Clone the repository: ```git clone https://github.com/idekerlab/cy-rest-python```
 1. Change directory: ```cd cy-rest-python```
-
-```
-ipython notebook
-```
-
-to start.  Don't forget to start Cytoscape before you run these examples!
+1. Start IPython Notebook: ```ipython notebook```
+1. Click _**index.ipynb**_ to start the example
