@@ -28,7 +28,7 @@ __A new way to access Cytoscape from your favorite tools__
 #### [Introduction: What is cyREST?](Introduction)
 #### [Installation](Installation-Guide)
 #### [Quick Start Guide](Quick-Start-Guide)
-#### Guide for Specific Languages
+#### User Guide for Popular Programming Languages
 * [Python](Python-Examples)
 * [R](R-Examples)
 * [JavaScript (Node.js)](https://github.com/idekerlab/cy-rest-node)
