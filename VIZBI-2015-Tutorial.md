@@ -5,11 +5,11 @@ Cytoscape was a stand-alone desktop application designed primarily for point-and
 
 In this tutorial session, you will learn how to build reproducible network data analysis and visualization workflows with the following tools:
 
-* Cytoscape 3.2.x
-* cyREST App
-* IPython Notebook
-* Popular Python libraries, such as NetworkX
-* Docker
+* [Cytoscape 3.2.x](http://www.cytoscape.org/)
+* [cyREST App](http://apps.cytoscape.org/apps/cyrest)
+* [IPython Notebook](http://ipython.org/notebook.html)
+* Popular Python libraries, such as [NetworkX](https://networkx.github.io/)
+* [Docker](https://www.docker.com/)
 
 ### Outline of Part 2
 * Introduction to cyREST
