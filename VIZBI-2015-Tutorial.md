@@ -1,5 +1,7 @@
 ## Cytoscape, IPython and reproducible network analysis workflows
 
+This is a support page for the tutorial session at [VIZBI 2015](http://www.vizbi.org/2015/).
+
 ### Introduction
 Cytoscape was a stand-alone desktop application designed primarily for point-and-click GUI operations.  However, as biological data sets grow, biologists need to manage large-scale data analysis and visualization workflows which require some sort of automation.  To solve this problem, we have developed a Cytoscape App called cyREST, a RESTful API module for Cytoscape.
 
