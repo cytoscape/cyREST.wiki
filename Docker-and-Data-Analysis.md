@@ -24,15 +24,25 @@ Network data analysis / visualization is a non-trivial task.  You need to use va
 * NumPy
 * SciPy
 
-All of these should be installed manually before executing our examples.  This takes some time for first time users and it can be a barrier for busy scientists.  Our goal is providing shortcut for them; instead of writing a long software installation guide, we will provide Docker Images for network and visualization.
-
+All of these should be installed manually before executing our examples.  This takes some time for first time users and it can be a barrier for busy scientists.  Our goal is providing shortcut for them; instead of writing a long software installation guide, we will provide Docker Images for network analysis and visualization.
 
 ### Reproducibility
 In science, reproducibility of the experiments is the foundation of its openness.  Unfortunately, even computational, or _dry_, experiments are hard to reproduce because of the problems we discussed above.  The combination of Docker and IPython Notebook can be a solution for it.
 
-#### Docker as  a portable environment to re-run the protocol
-#### IPython Notebook as the lab notebook for computational experiments
+#### Docker
+Since Docker can include specific versions of software packages and exact same setting files you used for your research, you can use Docker as a portable environment to reproduce your entire data analysis pipeline.  
 
+#### IPython Notebook
+Just like your paper lab notebooks, you can use IPython Notebook as the lab notebook for computational experiments.  If you run IPython Notebook server on Docker container, you can re-run the entire data analysis pipeline on every machine running Docker.  
 
-## Setup
-Docker web site has a complete guide to install docker and related tools to your machine.  Please follow this instruction
+## Getting Started
+There are tons of good (and free) documents for Docker.  Before you use our sample images, you need to understand basic commands for Docker.  Here is the link to useful Docker documentations:  
+
+### Install Docker
+
+### Basic Docker Commands
+
+### Run IPython Notebook on Docker
+When you run [Python examples]() 
+  
+* Official Docker Images from Cytoscape Consortium
