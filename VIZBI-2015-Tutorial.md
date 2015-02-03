@@ -22,8 +22,19 @@ In this tutorial session, you will learn how to build reproducible network data 
 * Popular Python libraries, such as [NetworkX](https://networkx.github.io/)
 * [Docker](https://www.docker.com/)
 
-### Outline of Part 2
-* Introduction to cyREST
+### Outline of the tutorial
+
+#### Background
+* Why cyREST?
+  * Demand for automation
+　* Cytoscape-as-a-service
+* IPython Notebook and Science
+  * Reproducible workflows
+  * _Sharable lab notebook for bioinformaticians_
+* Docker for Science
+
+#### Hands-On
+
 * Building data analysis environment with Docker
 * What is IPython Notebook?
 * Simple Data Integration and Analysis with NetworkX
