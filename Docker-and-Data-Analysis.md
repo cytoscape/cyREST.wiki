@@ -1,7 +1,7 @@
 ![](https://d3oypxn00j2a10.cloudfront.net/0.12.10/images/pages/brand_guidelines/small_h.png)
 
 ## What is Docker?
-For scientists and engineers, [Docker](https://www.docker.com/) is an alternative to virtual machines.  In general, scientific applications are not user friendly; even the installation process is complicated and is time consuming process.  Docker is a solution to simplify the software setup problems.  You can pack all of your data analysis/visualization environments to Docker container(s).  Please read [Docker official documents](https://docs.docker.com/) if you are not familiar with its concepts.
+For scientists and engineers, [Docker](https://www.docker.com/) is an alternative to virtual machines.  In general, scientific applications are not user friendly; even the installation process is complicated and is a time consuming process.  Docker is a solution to simplify the application setup problems.  You can pack all of your data analysis/visualization environments to Docker container(s).  Please read [Docker official documents](https://docs.docker.com/) if you are not familiar with its concepts.
 
 * [What is Docker?](https://www.docker.com/whatisdocker/)
 
