@@ -27,24 +27,21 @@ In this tutorial session, you will learn how to build reproducible network data 
 #### Background
 * Why cyREST?
   * Demand for automation
-　* Cytoscape-as-a-service
+  * Cytoscape-as-a-service
 * IPython Notebook and Science
   * Reproducible workflows
   * _Sharable lab notebook for bioinformaticians_
 * Docker for Science
+  * Sharing the whole data analysis environment as a container
 
 #### Hands-On
-
-* Building data analysis environment with Docker
-* What is IPython Notebook?
-* Simple Data Integration and Analysis with NetworkX
-* Publish as a Web Application
-
-
-
-
-
-
-
-
-
+* _Hello-World_
+  * Call Cytoscape from your web browser
+  * Run Docker container
+  * Call Cytoscape from IPython Notebook running on Docker
+* Building data analysis workflow as an IPython Notebook
+  * cyREST basics:
+    * Create/load networks
+    * GET/PUT/POST/DELETE data objects
+  * Simple Data Integrationand Analysis with NetworkX
+* (Optional) Publish your visualization as a Web Application
