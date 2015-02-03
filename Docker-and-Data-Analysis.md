@@ -1,31 +1,37 @@
 ![](https://d3oypxn00j2a10.cloudfront.net/0.12.10/images/pages/brand_guidelines/small_h.png)
 
-## What is Docker?
-For scientists and engineers, [Docker](https://www.docker.com/) is an alternative to virtual machines.  In general, scientific applications are not user friendly; even the installation process is complicated and is a time consuming process.  Docker is a solution to simplify the application setup problems.  You can pack all of your data analysis/visualization environments to Docker container(s).  Please read [Docker official documents](https://docs.docker.com/) if you are not familiar with its concepts.
+## Background
+
+### What is Docker?
+For scientists and engineers, [Docker](https://www.docker.com/) is an alternative to virtual machines to make their data analysis workflow reproducible.  In general, scientific applications are not user friendly; even the installation process is complicated and is a time consuming process.  Docker is a solution to simplify such application setup problems.  You can pack all of your data analysis/visualization applications to Docker container(s).  Please read [Docker official documents](https://docs.docker.com/) if you are not familiar with its concepts.
 
 * [What is Docker?](https://www.docker.com/whatisdocker/)
 
-## Why Docker?
-Engineers and (data) scientists should focus on data analysis and visualization, not software installation.  
+### Why Docker?
+Engineers and (data) scientists should focus on data analysis and visualization, not software installation.  If they can share common data analysis environments like the following, they do not have to spend their time to deal with common software installation problems, such as finding correct combination of versions of  popular libraries, setting proper options to start applications, etc.
 
-### Portability
-Data analysis is a non-trivial task.  You need to use various kinds of tools to analyze and visualize your data sets.  This means building up your own data analysis environment is another headache because you need to pay attention to tool dependencies, versions, install scripts, etc.  For example, our Python examples depend on some of the popular Python libraries including:
+* Python + IPython Notebook + Pandas + NumPy/SciPy
+* R + igraph + Bioconductor
 
+The power of Docker, or _containers_, is that users can share popular data analysis environments as a file, called [Dockerfile](https://docs.docker.com/reference/builder/).  In addition, they can extend existing setups by inheriting images available from public (or private) repository ([Docker Hub](https://registry.hub.docker.com/)).
+
+### Docker for Network Analysis
+Network data analysis / visualization is a non-trivial task.  You need to use various kinds of tools to prepare, analyze, and visualize your data sets.  This means setting up your own data analysis environment is another headache because you need to handle tool dependencies, versions, install scripts, etc.  For example, our Python examples depend on some of the popular Python libraries including:
+
+* IPython Notebook
 * Pandas
 * NetworkX
 * NumPy
 * SciPy
 
-All of these should be installed manually before executing our examples.  This takes some time for first time users and it can be a barrier for busy 
+All of these should be installed manually before executing our examples.  This takes some time for first time users and it can be a barrier for busy scientists.  Our goal is providing shortcut for them; instead of writing a long software installation guide, we will provide Docker Images for network and visualization.
 
- 
+
 ### Reproducibility
-In science, reproducibility is the key.  Unfortunately, even computational protocols are hard to reproduce
+In science, reproducibility of the experiments is the foundation of its openness.  Unfortunately, even computational, or _dry_, experiments are hard to reproduce because of the problems we discussed above.  The combination of Docker and IPython Notebook can be a solution for it.
 
-
-### Expandability
-
-D
+#### Docker as  a portable environment to re-run the protocol
+#### IPython Notebook as the lab notebook for computational experiments
 
 
 ## Setup
