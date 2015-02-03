@@ -1,3 +1,9 @@
+![](http://cl.ly/XohP/logo300.png)
+
+![](http://ipython.org/_static/IPy_header.png)
+
+![](http://upload.wikimedia.org/wikipedia/commons/7/79/Docker_%28container_engine%29_logo.png)
+
 ## Cytoscape, IPython and reproducible network analysis workflows
 
 This is a support page for the tutorial session at [VIZBI 2015](http://www.vizbi.org/2015/).
