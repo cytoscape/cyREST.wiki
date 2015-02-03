@@ -43,5 +43,6 @@ In this tutorial session, you will learn how to build reproducible network data 
   * cyREST basics:
     * Create/load networks
     * GET/PUT/POST/DELETE data objects
-  * Simple Data Integrationand Analysis with NetworkX
+  * Call external services
+  * Simple network data analysis with NetworkX
 * (Optional) Publish your visualization as a Web Application
