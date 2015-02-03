@@ -1,4 +1,4 @@
-![](https://d3oypxn00j2a10.cloudfront.net/0.12.10/images/pages/brand_guidelines/small_h.png)
+![](http://upload.wikimedia.org/wikipedia/commons/7/79/Docker_%28container_engine%29_logo.png)
 
 ## Background
 
