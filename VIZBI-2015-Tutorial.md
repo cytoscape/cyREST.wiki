@@ -58,3 +58,14 @@ Part I will focus on introducing participants to new capabilities released with 
   * Call external services
   * Simple network data analysis with NetworkX
 * (Optional) Publish your visualization as a Web Application
+
+----
+### Homework
+
+#### Install Docker on your machine
+Usually, you need to install lots of software packages when you work on data analysis and visualization projects.  However, for this tutorial session, the only required software you need to install on your machine is [Docker]().
+
+#### FAQ
+
+##### Boot2docker
+* I cannot access my machine from the exposed port 
