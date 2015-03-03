@@ -3,7 +3,7 @@
 ## Background
 
 ### What is Docker?
-For scientists and engineers, [Docker](https://www.docker.com/) is an alternative to virtual machines to make their data analysis workflow reproducible.  In general, scientific applications are not user friendly; even the installation process is complicated and is a time consuming process.  Docker is a solution to simplify such application setup problems.  You can pack all of your data analysis/visualization applications to Docker container(s).  Please read [Docker official documents](https://docs.docker.com/) if you are not familiar with its concepts.
+For scientists and engineers, [Docker](https://www.docker.com/) is an alternative to virtual machines to make their data analysis workflows reproducible.  In general, scientific applications are __not__ user friendly; even the installation process is complicated because of external dependencies and is a time consuming process.  Docker is a solution to simplify such application setup problems.  With Docker, you can pack all of your data analysis/visualization applications in _containers_.  Please read [Docker official documents](https://docs.docker.com/) if you are not familiar with its concepts.
 
 * [What is Docker?](https://www.docker.com/whatisdocker/)
 
