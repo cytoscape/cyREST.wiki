@@ -60,12 +60,49 @@ Part I will focus on introducing participants to new capabilities released with 
 * (Optional) Publish your visualization as a Web Application
 
 ----
-### Homework
+## Homework
+__Since this is a very ambitious tutorial session packed with tons of new technologies, please setup your machine before the session!__
 
-#### Install Docker on your machine
-Usually, you need to install lots of software packages when you work on data analysis and visualization projects.  However, for this tutorial session, the only required software you need to install on your machine is [Docker]().
+### Supported Platforms
+* Mac OS X Mavericks or newer
+* Windows 7 and 8
+* Ubuntu (14.x highly recommended)
+
+The workflows may work on other platforms, but not tested.
+
+### For Part 1:
+For part 1, we use _traditional_-style software installation, which is, install all software packages directly on your machine.  Here is the list of required software:
+
+* [Latest version of Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* [Cytoscape 3.2.1](http://www.cytoscape.org/download.php)
+
+These are easy to install.  Simply double-click the installers and follow instructions.
+
+* Cytoscape Apps - You can install these from __Apps__ menu
+    * [cyREST](http://apps.cytoscape.org/apps/cyrest)
+
+
+### For Part 2:
+Usually, you need to install lots of software packages manually when you work on data analysis and visualization projects.  However, for this tutorial session, the only required software you need to install on your machine is [Docker]().
+
+#### Install Docker
+There are documents for each platform at Docker web site:
+
+* [Mac OS X](https://docs.docker.com/installation/mac/)
+* [Windows](https://docs.docker.com/installation/windows/)
+* [Ubuntu (Linux)](https://docs.docker.com/installation/ubuntulinux/)
+
+##### Run the analysis server
+The entire workflow will be executed in the container we provide.
+
+(not ready yet...)
+
 
 #### FAQ
 
-##### Boot2docker
+##### Boot2docker (For Windows and Mac Users)
 * I cannot access my machine from the exposed port 
+
+----
+### Questions?
+Please send your questions to [cytoscape-discuss](https://groups.google.com/forum/#!forum/cytoscape-discuss) Google Group or directly to me (kono at ucsd.edu).
