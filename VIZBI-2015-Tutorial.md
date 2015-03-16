@@ -6,28 +6,32 @@
 
 # Cytoscape, IPython, Docker, and reproducible network analysis workflows
 
+
 ## Welcome!
 This is the introduction page for the [VIZBI 2015](http://www.vizbi.org/2015/) tutorial session on 3/24/2015 (Tuesday).
 
-### News
+## News
 * 3/16/2015: Software installation page updated.
 * 3/3/2015: Lecture outline updated.
 * 2/2/2015: Outline of lecture and links added
 
-### Introduction
-Cytoscape _was_ a stand-alone desktop application designed primarily for point-and-click GUI operations.  However, as biological data sets grow, biologists need to manage large-scale data analysis and visualization workflows which require some sort of automation.  To solve this problem, we have developed a Cytoscape App called cyREST, a RESTful API module for Cytoscape.
+## Introduction
+![](http://www.cytoscape.org/images/logo/cy3logoOrange.svg)
 
-In this tutorial session, you will learn how to build reproducible network data analysis and visualization workflows with the following tools:
+Cytoscape _was_ a stand-alone desktop application designed primarily for point-and-click GUI operations.  However, as biological data sets grow, biologists need to manage large-scale data analysis and visualization workflows which require some tools for automation.  To solve this problem, we have developed a Cytoscape App called cyREST, a RESTful API module for Cytoscape.
+
+In this tutorial, you will learn how to build reproducible network data analysis and visualization workflows with the following standard tools:
 
 * [Cytoscape 3.2.x](http://www.cytoscape.org/)
 * [cyREST App](http://apps.cytoscape.org/apps/cyrest)
 * [IPython Notebook](http://ipython.org/notebook.html)
-* Popular Python libraries, such as [NetworkX](https://networkx.github.io/)
+* Popular Python libraries, such as [NetworkX](https://networkx.github.io/), [Pandas](http://pandas.pydata.org/), and [Bokeh](http://bokeh.pydata.org/en/latest/).
 * [Docker](https://www.docker.com/)
 
-### Outline of the tutorial
+## Outline
+This tutorial session consists of two parts: quick tour of the latest version of Cytoscape (3.2.1) and building reproducible network data visualization workflow with modern environment. 
 
-#### Part 1: Quick Tour of Cytoscape 3.2
+### Part 1: Quick Tour of Cytoscape 3.2
 Part I will focus on introducing participants to new capabilities released with Cytoscape 3.2, including adding charts and graphs to nodes, publishing Cytoscape networks to the web using Cytoscape.js.
 
 * Loading and manipulating network data in Cytoscape
