@@ -4,11 +4,13 @@
 
 ![](http://upload.wikimedia.org/wikipedia/commons/7/79/Docker_%28container_engine%29_logo.png)
 
-## Cytoscape, IPython, Docker, and reproducible network analysis workflows
+# Cytoscape, IPython, Docker, and reproducible network analysis workflows
 
-This is a support page for the tutorial session at [VIZBI 2015](http://www.vizbi.org/2015/).
+## Welcome!
+This is the introduction page for the [VIZBI 2015](http://www.vizbi.org/2015/) tutorial session on 3/24/2015 (Tuesday).
 
 ### News
+* 3/16/2015: Software installation page updated.
 * 3/3/2015: Lecture outline updated.
 * 2/2/2015: Outline of lecture and links added
 
