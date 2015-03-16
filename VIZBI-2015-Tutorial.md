@@ -29,11 +29,20 @@ In this tutorial, you will learn how to build reproducible network data analysis
 * Popular Python libraries, such as [NetworkX](https://networkx.github.io/), [Pandas](http://pandas.pydata.org/), and [Bokeh](http://bokeh.pydata.org/en/latest/).
 * [Docker](https://www.docker.com/)
 
+### Prerequisites
+* Some experience with Cytoscape
+  * You don't have to be an expert of Cytoscape, but some basic knowledge, such as networks, tables, and Styles might help. 
+* Basic knowledge of Python or similar scripting languages
+  * Just the basics, like primitive data types, conditional statements, and loops.
+  * We will use Python for examples, but will not go into details of Python-specific features.
+* Familiarity with command line user interface
+  * cd, ls, pwd, etc.
+
 ## Overview of Tutorials
 This tutorial session consists of two parts: quick tour of the latest version of Cytoscape (3.2.1) and building reproducible network data visualization workflow with modern environment. 
 
 ### Part 1: Quick Tour of Cytoscape 3.2 
-#### 9:30 AM - 10:30 AM
+#### 3/24/2015 9:30 AM - 10:30 AM
 
 ![](http://www.cytoscape.org/images/release_notes/cy32-release-kegg1.png)
 
@@ -47,14 +56,16 @@ Part I will focus on introducing participants to new capabilities released with 
 * Export visualizations as a complete web application using [Cytoscape.js](http://js.cytoscape.org/) 
 
 ### Part 2: Building Reproducible Network Visualization Workflows with Docker, IPython, and Cytoscape
-#### 10:40 AM - 1:00 PM
+#### 3/24/2015 10:40 AM - 1:00 PM
 
-Part II of this tutorial will focus on reproducibility of your workflow.  If you use Cytoscape as your workbench for network data visualization, you can share your __results__ as Cytoscape session files or as images in PDF.  But how about the __process__?  In this newly designed tutorial, you will learn how to build your own workflow     
+Part II of this tutorial will focus on reproducibility of your workflow.  If you use Cytoscape as your workbench for network data visualization, you can share your __results__ as Cytoscape session files or as images in PDF.  But how about the __process__?  In this newly designed tutorial, you will learn how to build your own workflow with modern data analysis tools.   
 
-* Why cyREST?
-  * Demand for automation
-  * Cytoscape-as-a-service
-* IPython Notebook and Science
+#### Outline
+
+##### Introduction
+* Why [cyREST](http://apps.cytoscape.org/apps/cyrest)?
+    * Cytoscape-as-a-service
+* IPython Notebook
   * Reproducible workflows
   * _Sharable lab notebook for bioinformaticians_
 * Docker for Science
