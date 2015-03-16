@@ -25,7 +25,7 @@ In this tutorial, you will learn how to build reproducible network data analysis
 
 * [Cytoscape 3.2.x](http://www.cytoscape.org/)
 * [cyREST App](http://apps.cytoscape.org/apps/cyrest)
-* [IPython Notebook](http://ipython.org/notebook.html)
+* [IPython Notebook (Jupyter)](http://ipython.org/notebook.html)
 * Popular Python libraries, such as [NetworkX](https://networkx.github.io/), [Pandas](http://pandas.pydata.org/), and [Bokeh](http://bokeh.pydata.org/en/latest/).
 * [Docker](https://www.docker.com/)
 
@@ -37,6 +37,7 @@ In this tutorial, you will learn how to build reproducible network data analysis
   * We will use Python for examples, but will not go into details of Python-specific features.
 * Familiarity with command line user interface
   * cd, ls, pwd, etc.
+* Git and GitHub (Optional, but helpful if you know some basics)
 
 ## Overview of Tutorials
 This tutorial session consists of two parts: quick tour of the latest version of Cytoscape (3.2.1) and building reproducible network data visualization workflow with modern environment. 
@@ -58,31 +59,56 @@ Part I will focus on introducing participants to new capabilities released with 
 ### Part 2: Building Reproducible Network Visualization Workflows with Docker, IPython, and Cytoscape
 #### 3/24/2015 10:40 AM - 1:00 PM
 
+![](http://cl.ly/image/2P0h3B1X3v1B/jupyter1.png)
+
+
 Part II of this tutorial will focus on reproducibility of your workflow.  If you use Cytoscape as your workbench for network data visualization, you can share your __results__ as Cytoscape session files or as images in PDF.  But how about the __process__?  In this newly designed tutorial, you will learn how to build your own workflow with modern data analysis tools.   
 
 #### Outline
 
 ##### Introduction
 * Why [cyREST](http://apps.cytoscape.org/apps/cyrest)?
-    * Cytoscape-as-a-service
-* IPython Notebook
+  * RESTful API and Resource-Oriented Architecture 
+  * Cytoscape-as-a-service
+* IPython Notebook / Jupyter
   * Reproducible workflows
   * _Sharable lab notebook for bioinformaticians_
 * Docker for Science
+  * Your data analysis environment as code
   * Sharing the whole data analysis environment as a container
 
 ##### Hands-On
-* _Hello-World_
+###### _Hello-World_
+* Run your portable data analysis environment on Docker
+  * Docker Basics: start, stop, and remove containers
+  * Edit Dockerfile
+  * Build new image
+* Drive Cytoscape via cyREST
   * Call Cytoscape from your web browser
-  * Run Docker container
-  * Call Cytoscape from IPython Notebook running on Docker
-* Building data analysis workflow as an IPython Notebook
-  * cyREST basics:
-    * Create/load networks
-    * GET/PUT/POST/DELETE data objects
-  * Call external services
-  * Simple network data analysis with NetworkX
+  * Call Cytoscape from [curl](http://curl.haxx.se/)
+  * Call Cytoscape from IPython Notebook
+
+###### Building Data Visualization Workflow as an IPython Notebook
+* cyREST basics
+  * Create/load networks
+  * GET/PUT/POST/DELETE data objects
+* Call external services
+  * Interaction / pathway databases
+  * Annotations
+* Data integration with Pandas
+* Simple network data analysis with NetworkX
+* (Semi-) Automatic Data visualization with Cytoscape and Cytoscape.js
+
+###### Share the process, not the result!
+* GitHub for sharing your notebooks
+* [nbviewer](http://nbviewer.ipython.org/) - A simple way to share Jupyter Notebooks 
+* [Docker Hub](https://registry.hub.docker.com/) for sharing your data analysis environments
+
 * (Optional) Publish your visualization as a Web Application
+
+###### Summary
+* Reproducible _dry_ experiments
+* Service-oriented world for biology
 
 ----
 ## Homework
