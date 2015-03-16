@@ -4,14 +4,15 @@
 
 ![](http://upload.wikimedia.org/wikipedia/commons/7/79/Docker_%28container_engine%29_logo.png)
 
-# Cytoscape, IPython, Docker, and reproducible network analysis workflows
-
+# Cytoscape, IPython, Docker, and reproducible network data visualization workflows
 
 ## Welcome!
-This is the introduction page for the [VIZBI 2015](http://www.vizbi.org/2015/) tutorial session on 3/24/2015 (Tuesday).
+This is the introduction page for the [VIZBI 2015](http://www.vizbi.org/2015/) tutorial session on 3/24/2015 (Tuesday) in Boston.
+
+#### [Registration is still open!](http://vizbi.org/2015/Registration/)
 
 ## News
-* 3/16/2015: Software installation page updated.
+* 3/16/2015: Overview section updated.
 * 3/3/2015: Lecture outline updated.
 * 2/2/2015: Outline of lecture and links added
 
@@ -28,10 +29,15 @@ In this tutorial, you will learn how to build reproducible network data analysis
 * Popular Python libraries, such as [NetworkX](https://networkx.github.io/), [Pandas](http://pandas.pydata.org/), and [Bokeh](http://bokeh.pydata.org/en/latest/).
 * [Docker](https://www.docker.com/)
 
-## Outline
+## Overview of Tutorials
 This tutorial session consists of two parts: quick tour of the latest version of Cytoscape (3.2.1) and building reproducible network data visualization workflow with modern environment. 
 
-### Part 1: Quick Tour of Cytoscape 3.2
+### Part 1: Quick Tour of Cytoscape 3.2 
+#### 9:30 AM - 10:30 AM
+
+![](http://www.cytoscape.org/images/release_notes/cy32-release-kegg1.png)
+
+
 Part I will focus on introducing participants to new capabilities released with Cytoscape 3.2, including adding charts and graphs to nodes, publishing Cytoscape networks to the web using Cytoscape.js.
 
 * Loading and manipulating network data in Cytoscape
@@ -40,9 +46,11 @@ Part I will focus on introducing participants to new capabilities released with 
 * Adding graphical annotations such as text, images, shapes, and arrows to a Cytoscape network
 * Export visualizations as a complete web application using [Cytoscape.js](http://js.cytoscape.org/) 
 
-#### Part 2: Building Reproducible Workflows with Docker, IPython, and Cytoscape
+### Part 2: Building Reproducible Network Visualization Workflows with Docker, IPython, and Cytoscape
+#### 10:40 AM - 1:00 PM
 
-##### Background
+Part II of this tutorial will focus on reproducibility of your workflow.  If you use Cytoscape as your workbench for network data visualization, you can share your __results__ as Cytoscape session files or as images in PDF.  But how about the __process__?  In this newly designed tutorial, you will learn how to build your own workflow     
+
 * Why cyREST?
   * Demand for automation
   * Cytoscape-as-a-service
