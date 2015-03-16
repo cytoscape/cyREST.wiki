@@ -134,7 +134,12 @@ These are easy to install.  Simply double-click the installers and follow instru
     * [cyREST](http://apps.cytoscape.org/apps/cyrest)
 
 #### For Part 2:
-Usually, you need to install lots of software packages manually when you work on data analysis and visualization projects.  However, for this tutorial session, the only required software you need to install on your machine is [Docker](https://www.docker.com/).
+Usually, you need to install lots of software packages manually when you work on data analysis and visualization projects.  However, for this tutorial session, the only required software packages you need to install are [Docker](https://www.docker.com/) and [Git](http://git-scm.com/).
+
+##### Install Git Client
+Examples and notebooks will be distributed via GitHub repository and you need to know at least how to _clone_ the repository.
+ 
+* [Download and Install  Git](http://git-scm.com/downloads)
 
 ##### Install Docker
 There are good documents for each platform at Docker web site:
