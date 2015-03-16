@@ -99,11 +99,10 @@ Part II of this tutorial will focus on reproducibility of your workflow.  If you
 * Simple network data analysis with NetworkX
 * (Semi-) Automatic Data visualization with Cytoscape and Cytoscape.js
 
-###### Share the process, not the result!
+###### Share the process, not only the result!
 * GitHub for sharing your notebooks
-* [nbviewer](http://nbviewer.ipython.org/) - A simple way to share Jupyter Notebooks 
+* [nbviewer](http://nbviewer.ipython.org/) - A simple way to share Jupyter Notebooks
 * [Docker Hub](https://registry.hub.docker.com/) for sharing your data analysis environments
-
 * (Optional) Publish your visualization as a Web Application
 
 ###### Summary
@@ -111,7 +110,8 @@ Part II of this tutorial will focus on reproducibility of your workflow.  If you
 * Service-oriented world for biology
 
 ----
-## Homework
+
+## Homework For Participants
 __Since this is a very ambitious tutorial session packed with tons of new technologies, please setup your machine before the session!__
 
 ### Supported Platforms
@@ -121,8 +121,9 @@ __Since this is a very ambitious tutorial session packed with tons of new techno
 
 The workflows may work on other platforms, but not tested.
 
-### For Part 1:
-For part 1, we use _traditional_-style software installation, which is, install all software packages directly on your machine.  Here is the list of required software:
+### Set up your machine
+#### For Part 1:
+For part 1, we will use _traditional_-style software installation, which is, install all software packages directly on your machine.  Here is the list of required software:
 
 * [Latest version of Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [Cytoscape 3.2.1](http://www.cytoscape.org/download.php)
@@ -132,22 +133,22 @@ These are easy to install.  Simply double-click the installers and follow instru
 * Cytoscape Apps - You can install these from __Apps__ menu
     * [cyREST](http://apps.cytoscape.org/apps/cyrest)
 
+#### For Part 2:
+Usually, you need to install lots of software packages manually when you work on data analysis and visualization projects.  However, for this tutorial session, the only required software you need to install on your machine is [Docker](https://www.docker.com/).
 
-### For Part 2:
-Usually, you need to install lots of software packages manually when you work on data analysis and visualization projects.  However, for this tutorial session, the only required software you need to install on your machine is [Docker]().
-
-#### Install Docker
-There are documents for each platform at Docker web site:
+##### Install Docker
+There are good documents for each platform at Docker web site:
 
 * [Mac OS X](https://docs.docker.com/installation/mac/)
 * [Windows](https://docs.docker.com/installation/windows/)
 * [Ubuntu (Linux)](https://docs.docker.com/installation/ubuntulinux/)
 
-##### Run the analysis server
+##### Run the notebook server
 The entire workflow will be executed in the container we provide.
 
-(not ready yet...)
+* [Docker Image we will use for this tutorial](https://registry.hub.docker.com/u/idekerlab/vizbi-2015/)
 
+(More details coming soon...)
 
 #### FAQ
 
