@@ -154,8 +154,16 @@ If you need GUI client, there are several choices:
 * [SourceTree](http://www.sourcetreeapp.com/)
 * [GitHub for Mac](https://mac.github.com/)
 
+###### Setup your GitHub repo
+To share your notebook and images through GitHub, you need an free GitHub account.  Here is an excellent document how to setup yours:
+
+* [Set Up Git](https://help.github.com/articles/set-up-git/)
+
 ###### Clone tutorial repository
 
+```
+git clone https://github.com/idekerlab/vizbi-2015.git
+``` 
 
 ##### Install Docker
 ![](http://cl.ly/aFm4/small_h-trans.png)
