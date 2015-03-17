@@ -149,6 +149,14 @@ Examples and notebooks will be distributed via GitHub repository and you need to
  
 * [Download and Install  Git](http://git-scm.com/downloads)
 
+If you need GUI client, there are several choices:
+
+* [SourceTree](http://www.sourcetreeapp.com/)
+* [GitHub for Mac](https://mac.github.com/)
+
+###### Clone tutorial repository
+
+
 ##### Install Docker
 ![](http://cl.ly/aFm4/small_h-trans.png)
 
