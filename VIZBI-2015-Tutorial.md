@@ -59,8 +59,7 @@ Part I will focus on introducing participants to new capabilities released with 
 ### Part 2: Building Reproducible Network Visualization Workflows with Docker, IPython, and Cytoscape
 #### 3/24/2015 10:40 AM - 1:00 PM
 
-![](http://cl.ly/image/2P0h3B1X3v1B/jupyter1.png)
-
+![](http://cl.ly/aFB8/jupyter1.png)
 
 Part II of this tutorial will focus on reproducibility of your workflow.  If you use Cytoscape as your workbench for network data visualization, you can share your __results__ as Cytoscape session files or as images in PDF.  But how about the __process__?  In this newly designed tutorial, you will learn how to build your own workflow with modern data analysis tools.   
 
