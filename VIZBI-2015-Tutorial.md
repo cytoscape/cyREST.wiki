@@ -135,6 +135,13 @@ These are easy to install.  Simply double-click the installers and follow instru
 #### For Part 2:
 Usually, you need to install lots of software packages manually when you work on data analysis and visualization projects.  However, for this tutorial session, the only required software packages you need to install are [Docker](https://www.docker.com/) and [Git](http://git-scm.com/).
 
+There are many books and free documents about Docker and git:
+##### For Git
+* [Pro Git](http://git-scm.com/book/en/v2)
+
+##### For Docker
+* [Docker in Practice](http://www.manning.com/miell/DockerInP_MEAP_ch1.pdf)
+
 ##### Install Git
 ![](http://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/512px-Git-logo.svg.png)
 
