@@ -115,7 +115,7 @@ __Since this is a very ambitious tutorial session packed with tons of new techno
 
 ### Supported Platforms
 * Mac OS X Mavericks or newer
-* Windows 7 and 8
+* Windows 7 and 8 (__64 bit version only!__)
 * Ubuntu (14.x highly recommended)
 
 The workflows may work on other platforms, but not tested.
