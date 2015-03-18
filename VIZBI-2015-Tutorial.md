@@ -111,11 +111,15 @@ Part II of this tutorial will focus on reproducibility of your workflow.  If you
 ----
 
 ## Homework For Participants
+
+### Important: Docker supports 64 bit machines only.  You need 64bit machine for this session.
+
+
 __Since this is a very ambitious tutorial session packed with tons of new technologies, please setup your machine before the session!__
 
 ### Supported Platforms
 * Mac OS X Mavericks or newer
-* Windows 7 and 8 (__64 bit version only!__)
+* Windows 7 and 8
 * Ubuntu (14.x highly recommended)
 
 The workflows may work on other platforms, but not tested.
