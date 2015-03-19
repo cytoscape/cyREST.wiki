@@ -183,17 +183,47 @@ There are good documents for each platform at Docker web site:
 * [Windows](https://docs.docker.com/installation/windows/)
 * [Ubuntu (Linux)](https://docs.docker.com/installation/ubuntulinux/)
 
+###### Video
+* [Introduction to Docker](http://shop.oreilly.com/product/0636920035732.do) - First few sections are free.  _Highly recommended_
+
+After you install Docker (and boot2docker if necessary), make sure you can run the sample container on your machine:
+
+For Windows / Mac Users (Boot2docker)
+```
+docker run -i -t ubuntu /bin/bash
+```
+
+For Linux Users
+```
+sudo docker run -i -t ubuntu /bin/bash
+```
+
+If you can run some shell command, like _ls_, now you are ready to go! 
+
 ##### Run the notebook server
 The entire workflow will be executed in the container we provide.
 
 * [Docker Image we will use for this tutorial](https://registry.hub.docker.com/u/idekerlab/vizbi-2015/)
 
-(More details coming soon...)
 
 #### FAQ
 
 ##### Boot2docker (For Windows and Mac Users)
-* I cannot access my machine from the exposed port 
+* I cannot access my container
+
+If you use boot2docker, you are running Docker container in a virtual machine and you cannot access container's services from __localhost__.  To check the IP address of the VM, type:
+
+```
+boot2docker ip
+```
+
+Sample rc file:
+
+```bash
+export DOCKER_HOST=tcp://192.168.59.103:2376
+export DOCKER_CERT_PATH=/Users/kono/.boot2docker/certs/boot2docker-vm
+export DOCKER_TLS_VERIFY=1
+```
 
 ----
 ### Questions?
