@@ -221,7 +221,7 @@ http://192.168.59.103
 
 Once you login, you can see the following page:
 
-!()[http://cl.ly/aIGF/notebook1.png]
+![](http://cl.ly/aIGF/notebook1.png)
 
 __Congratulations!  Now you are running your own portable data analysis environment in the Docker container__.
 
