@@ -119,7 +119,7 @@ __Since this is a very ambitious tutorial session packed with tons of new techno
 
 ### Supported Platforms
 * Mac OS X Mavericks or newer
-* Windows 7 and 8
+* Windows 7 or 8 (64 bit version ONLY)
 * Ubuntu (14.x highly recommended)
 
 The workflows may work on other platforms, but not tested.
@@ -133,8 +133,13 @@ For part 1, we will use _traditional_-style software installation, which is, ins
 
 These are easy to install.  Simply double-click the installers and follow instructions.
 
-* Cytoscape Apps - You can install these from __Apps__ menu
+* Cytoscape Apps:
     * [cyREST](http://apps.cytoscape.org/apps/cyrest)
+    * [KEGGScape](http://apps.cytoscape.org/apps/keggscape)
+
+Note: Currently, we have an issue to install latest version of cyREST from __App Manager__.  To install the latest one, please use the _Install_ button on the App Store page. 
+
+![](http://cl.ly/aHfT/cyrest_install.png)
 
 #### For Part 2:
 Usually, you need to install lots of software packages manually when you work on data analysis and visualization projects.  However, for this tutorial session, the only required software packages you need to install are [Docker](https://www.docker.com/) and [Git](http://git-scm.com/).
