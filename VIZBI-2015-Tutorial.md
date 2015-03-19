@@ -12,6 +12,7 @@ This is the introduction page for the [VIZBI 2015](http://www.vizbi.org/2015/) t
 #### [Registration is still open!](http://vizbi.org/2015/Registration/)
 
 ## News
+* 3/19/2015: Homework section updated.
 * 3/16/2015: Overview section updated.
 * 3/3/2015: Lecture outline updated.
 * 2/2/2015: Outline of lecture and links added
