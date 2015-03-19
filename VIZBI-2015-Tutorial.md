@@ -205,6 +205,28 @@ The entire workflow will be executed in the container we provide.
 
 * [Docker Image we will use for this tutorial](https://registry.hub.docker.com/u/idekerlab/vizbi-2015/)
 
+To run this container, type:
+
+```
+docker run -d -p 80:8888 -e "PASSWORD=you_can_use_your_own_pw" -e "USE_HTTP=1" idekerlab/vizbi-2015
+```
+
+where __you_can_use_your_own_pw__ is your password to access the IPython Notebook server.  This may take a while because it automatically downloads all required software to run complex data analysis pipeline.
+
+Once it's done, access your notebook from the following URL:
+
+```
+http://192.168.59.103
+```
+
+Once you login, you can see the following page:
+
+!()[http://cl.ly/aIGF/notebook1.png]
+
+__Congratulations!  Now you are running your own portable data analysis environment in the Docker container__.
+
+We may use newer image in the tutorial, but for now, you just need to understand basic command how to run a Docker image. 
+
 
 #### FAQ
 
