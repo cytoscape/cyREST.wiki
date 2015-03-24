@@ -9,7 +9,10 @@
 ## Welcome!
 This is the introduction page for the [VIZBI 2015](http://www.vizbi.org/2015/) tutorial session on 3/24/2015 (Tuesday) in Boston.
 
+* [Lecture Slides](http://www.slideshare.net/keiono/vizbi-2015-tutorial-cytoscape-ipython-docker-and-reproducible-network-data-visualization-workflows) for the Tutorial Session on 3/24 @Broad.
+
 ## News
+* 3/24/2015: Lecture slides are available [here](http://www.slideshare.net/keiono/vizbi-2015-tutorial-cytoscape-ipython-docker-and-reproducible-network-data-visualization-workflows).
 * 3/19/2015: Homework section updated.
 * 3/16/2015: Overview section updated.
 * 3/3/2015: Lecture outline updated.
