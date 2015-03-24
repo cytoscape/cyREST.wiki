@@ -9,8 +9,6 @@
 ## Welcome!
 This is the introduction page for the [VIZBI 2015](http://www.vizbi.org/2015/) tutorial session on 3/24/2015 (Tuesday) in Boston.
 
-#### [Registration is still open!](http://vizbi.org/2015/Registration/)
-
 ## News
 * 3/19/2015: Homework section updated.
 * 3/16/2015: Overview section updated.
