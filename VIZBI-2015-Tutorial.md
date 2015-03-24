@@ -11,6 +11,8 @@ This is the introduction page for the [VIZBI 2015](http://www.vizbi.org/2015/) t
 
 * [Lecture Slides](http://www.slideshare.net/keiono/vizbi-2015-tutorial-cytoscape-ipython-docker-and-reproducible-network-data-visualization-workflows) for the Tutorial Session on 3/24 @Broad.
 
+<iframe src="//www.slideshare.net/slideshow/embed_code/46238218" width="425" height="355" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen> </iframe> <div style="margin-bottom:5px"> <strong> <a href="//www.slideshare.net/keiono/vizbi-2015-tutorial-cytoscape-ipython-docker-and-reproducible-network-data-visualization-workflows" title="VIZBI 2015 Tutorial: Cytoscape, IPython, Docker, and Reproducible Network Data Visualization Workflows" target="_blank">VIZBI 2015 Tutorial: Cytoscape, IPython, Docker, and Reproducible Network Data Visualization Workflows</a> </strong> from <strong><a href="//www.slideshare.net/keiono" target="_blank">Keiichiro Ono</a></strong> </div>
+
 ## News
 * 3/24/2015: Lecture slides are available [here](http://www.slideshare.net/keiono/vizbi-2015-tutorial-cytoscape-ipython-docker-and-reproducible-network-data-visualization-workflows).
 * 3/19/2015: Homework section updated.
