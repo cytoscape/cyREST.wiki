@@ -250,14 +250,30 @@ export DOCKER_TLS_VERIFY=1
 ```
 
 ## Links
+
 ### Docker
+* [Docker Official Web Site]()
+
 ### Jupyter / IPython Notebook
+* [Jupyter Project](http://jupyter.org/)
+* [IPython Notebook](http://ipython.org/notebook.html)
+
 ### cyREST
 * [App Store Page for cyREST](http://apps.cytoscape.org/apps/cyrest)
 * Example Code
     * [Python Examples](https://github.com/idekerlab/cy-rest-python)
         * [Python-cyREST Cookbook](http://nbviewer.ipython.org/github/idekerlab/cy-rest-python/blob/develop/basic/CyREST_Cookbook.ipynb)
     * [R Examples](https://github.com/idekerlab/cy-rest-R)
+
+## Books
+### Docker
+* [Docker Cookbook](http://shop.oreilly.com/product/0636920036791.do)
+* [Docker in Action](http://www.manning.com/nickoloff/)
+
+### Python and data analysis
+* [Python for Data Analysis](http://shop.oreilly.com/product/0636920023784.do) - Great book by the author of [Pandas](http://pandas.pydata.org/) library
+
+### Data Visualization
 
 ----
 ### Questions?
