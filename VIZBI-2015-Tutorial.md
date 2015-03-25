@@ -235,7 +235,7 @@ We may use newer image in the tutorial, but for now, you just need to understand
 ##### Boot2docker (For Windows and Mac Users)
 * I cannot access my container
 
-If you use boot2docker, you are running Docker container in a virtual machine and you cannot access container's services from __localhost__.  To check the IP address of the VM, type:
+    If you use boot2docker, you are running Docker container in a virtual machine and you cannot access container's services from __localhost__.  To check the IP address of the VM, type:
 
 ```
 boot2docker ip
@@ -269,6 +269,9 @@ export DOCKER_TLS_VERIFY=1
 ### Docker
 * [Docker Cookbook](http://shop.oreilly.com/product/0636920036791.do)
 * [Docker in Action](http://www.manning.com/nickoloff/)
+
+#### Video Tutorial
+* [Introduction to Docker](http://shop.oreilly.com/product/0636920035732.do) (First few sections are free.)
 
 ### Python and data analysis
 * [Python for Data Analysis](http://shop.oreilly.com/product/0636920023784.do) - Great book by the author of [Pandas](http://pandas.pydata.org/) library
