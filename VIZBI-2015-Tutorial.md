@@ -249,6 +249,16 @@ export DOCKER_CERT_PATH=/Users/kono/.boot2docker/certs/boot2docker-vm
 export DOCKER_TLS_VERIFY=1
 ```
 
+## Links
+### Docker
+### Jupyter / IPython Notebook
+### cyREST
+* [App Store Page for cyREST](http://apps.cytoscape.org/apps/cyrest)
+* Example Code
+    * [Python Examples](https://github.com/idekerlab/cy-rest-python)
+        * [Python-cyREST Cookbook](http://nbviewer.ipython.org/github/idekerlab/cy-rest-python/blob/develop/basic/CyREST_Cookbook.ipynb)
+    * [R Examples](https://github.com/idekerlab/cy-rest-R)
+
 ----
 ### Questions?
 Please send your questions to [cytoscape-discuss](https://groups.google.com/forum/#!forum/cytoscape-discuss) Google Group or directly to me (kono at ucsd.edu).
