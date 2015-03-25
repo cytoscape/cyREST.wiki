@@ -202,13 +202,13 @@ sudo docker run -i -t ubuntu /bin/bash
 
 If you can run some shell command, like _ls_, now you are ready to go! 
 
-### Run the notebook server
+### Run the Jupyter Notebook Server
 The entire workflow will be executed in the container we provide.
 
 * [Docker Image we will use for this tutorial](https://registry.hub.docker.com/u/idekerlab/vizbi-2015/)
 * Sample Notebooks and Dockerfile: https://github.com/idekerlab/vizbi-2015
 
-#### How to use examples above
+#### How to Run Sample Notebooks
 1. Fork [this repository](https://github.com/idekerlab/vizbi-2015)
 1. Clone to your machine
 1. ```cd vizbi-2015```
