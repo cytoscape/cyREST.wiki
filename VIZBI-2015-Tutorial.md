@@ -202,12 +202,17 @@ sudo docker run -i -t ubuntu /bin/bash
 
 If you can run some shell command, like _ls_, now you are ready to go! 
 
-##### Run the notebook server
+### Run the notebook server
 The entire workflow will be executed in the container we provide.
 
 * [Docker Image we will use for this tutorial](https://registry.hub.docker.com/u/idekerlab/vizbi-2015/)
+* Sample Notebooks and Dockerfile: https://github.com/idekerlab/vizbi-2015
 
-To run this container, __AND__ mount notebooks in this repository:
+#### How to use examples above
+1. Fork [this repository](https://github.com/idekerlab/vizbi-2015)
+1. Clone to your machine
+1. ```cd vizbi-2015```
+1. To run this container, __AND__ mount notebooks in this repository, type the following command:
 
 ```
 docker run -d -p 80:8888 -v $PWD:/notebooks -e "PASSWORD=you_can_use_your_own_pw" -e "USE_HTTP=1" idekerlab/vizbi-2015
