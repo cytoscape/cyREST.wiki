@@ -220,6 +220,14 @@ docker run -d -p 80:8888 -v $PWD:/notebooks -e "PASSWORD=you_can_use_your_own_pw
 
 where __you_can_use_your_own_pw__ is your password to access the IPython Notebook server.  This may take a while because it automatically downloads all required software to run complex data analysis pipeline.
 
+Double check your boot2docker's IP address:
+
+```
+~/g/vizbi-2015 git:master ❯❯❯ boot2docker ip
+192.168.59.103
+~/g/vizbi-2015 git:master ❯❯❯
+```
+
 Once it's done, access your notebook from the following URL:
 
 ```
