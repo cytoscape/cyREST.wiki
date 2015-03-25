@@ -228,9 +228,11 @@ http://192.168.59.103
 
 Once you login, you can see the following page:
 
-![](http://cl.ly/aIGF/notebook1.png)
+![](http://cl.ly/aNoD/jupyter1.png)
 
-__Congratulations!  Now you are running your own portable data analysis environment in the Docker container__.
+Now go into ___tutorials___ directory.  You can see several sample notebooks.
+
+__Congratulations!  Now you are running your own portable data analysis environment in the Docker container__ and ready to play with some samples to control Cytoscape from Jupyter.
 
 We may use newer image in the tutorial, but for now, you just need to understand basic command how to run a Docker image. 
 
