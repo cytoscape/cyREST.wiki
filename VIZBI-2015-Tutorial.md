@@ -49,7 +49,6 @@ This tutorial session consists of two parts: quick tour of the latest version of
 
 ![](http://www.cytoscape.org/images/release_notes/cy32-release-kegg1.png)
 
-
 Part I will focus on introducing participants to new capabilities released with Cytoscape 3.2, including adding charts and graphs to nodes, publishing Cytoscape networks to the web using Cytoscape.js.
 
 * Loading and manipulating network data in Cytoscape
