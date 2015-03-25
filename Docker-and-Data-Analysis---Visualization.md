@@ -14,7 +14,7 @@ Engineers and (data) scientists should focus on data analysis and visualization,
 
 * Python + IPython Notebook + Pandas + NumPy/SciPy
 * R + igraph + Bioconductor
-* Ubuntu box specific version of _libc_ to compile package X
+* Ubuntu box with specific version of _libc_ to compile package X
 
 The power of Docker, or _containers_, is that users can share popular data analysis environments as a file, called [Dockerfile](https://docs.docker.com/reference/builder/).  In addition, they can extend existing setups by inheriting images available from public (or private) repository ([Docker Hub](https://registry.hub.docker.com/)).
 
