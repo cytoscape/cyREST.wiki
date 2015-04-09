@@ -1,3 +1,8 @@
+# 4/9/2015: For SDCSB Workshop Participants
+New introduction page for the workshop is available [here]()
+
+----
+
 ![](http://cl.ly/XohP/logo300.png)
 
 ![](http://ipython.org/_static/IPy_header.png)
