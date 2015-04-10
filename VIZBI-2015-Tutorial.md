@@ -1,5 +1,5 @@
 # For SDCSB Cytoscape Advanced Tutorial Participants
-## If you attend SDCSB Cytoscape Advanced Tutorial on 4/17/2015, please read [this](https://github.com/idekerlab/sdcsb-advanced-tutorial/wiki) document first.
+## If you are going to attend SDCSB Cytoscape Advanced Tutorial on 4/17/2015, please read [this](https://github.com/idekerlab/sdcsb-advanced-tutorial/wiki) page first.
 
 ----
 
