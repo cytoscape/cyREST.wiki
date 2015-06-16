@@ -1,4 +1,14 @@
 ## Old Announcements
+* 6/4/2015: 0.9.15 Released.  Updated for Cytoscape 3.2.1+ and Java 8.  
+* 4/1/2015: 0.9.14 Released.  Edge name bug in POST method has been fixed.
+* 3/23/2015: 0.9.13 Released.  Minor bug fix release.
+* 3/18/2015: 0.9.12 Released.  Many small bugs fixed.
+* 3/12/2015: 0.9.11 Released.  Session API bugs fixed.
+* __3/3/2015: There is a tutorial session for cyREST and IPython.  Please [register now](http://www.vizbi.org/2015/Registration/)!__
+    * [Introduction to the tutorial session at VIZBI 2015 Boston](https://github.com/idekerlab/cyREST/wiki/VIZBI-2015-Tutorial)
+* 1/27/2015: 0.9.10 Released.  Minor bug fix release.
+* 1/22/2015: 0.9.9 Released.  Minor bug fix version, and tested with Java 8 & Cytoscape 3.2.1
+* 12/12/2014: 0.9.8 Released.  POSTing Edge List now respects collection name.
 * __10/6/2014__: 0.9.0 released!  It is available from [App Store](http://apps.cytoscape.org/apps/cyrest).
 * __9/30/2014__: User documents and examples have been updated!
 * __9/22/2014__: [0.9.0-beta released](https://github.com/keiono/cy-rest/releases/tag/0.9.0-beta).  This is the feature-freeze version.
