@@ -14,5 +14,7 @@ We had several workshops using cyREST and other tools for
 
 * [VIZBI 2015 Tutorial: Cytoscape, IPython, Docker and Reproducible Data Visualization Workflow](https://github.com/idekerlab/vizbi-2015) - 3/24/2015
     * [Lecture slides](http://www.slideshare.net/keiono/vizbi-2015-tutorial-cytoscape-ipython-docker-and-reproducible-network-data-visualization-workflows)
+
+
 * [SDCSB Cytoscape Advanced Tutorial](https://github.com/idekerlab/sdcsb-advanced-tutorial/wiki) - 4/17/2015
     * [Lecture slides](http://www.slideshare.net/keiono/sdcsb-cytoscape-advanced-tutorial)
