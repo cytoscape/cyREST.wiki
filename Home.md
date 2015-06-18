@@ -25,6 +25,11 @@ __Build your own Cytoscape workflows with R, Python, and all other popular tools
 ![](http://cl.ly/Xemf/networkx_cytoscape.png)
 [High-res version](http://cl.ly/Xemf/networkx_cytoscape.png)
 
+![](http://cl.ly/bfUV/structure-aware-layout.png)
+[High-res version](http://cl.ly/bfUV/structure-aware-layout.png)
+
+----
+
 ## Table of Contents
 
 #### [Introduction: What is cyREST?](Introduction)
@@ -39,6 +44,9 @@ __Build your own Cytoscape workflows with R, Python, and all other popular tools
 #### [Complete REST API Documentation V1](http://keiono.github.io/cy-rest/)
 #### [Roadmap](Roadmap)
 ----
+
+### Please Cite cyREST for project sustainability
+(TBD)
 
 ## Questions?
 Please send us your questions and comments to our [mailing list](https://groups.google.com/forum/#!forum/cytoscape-discuss).
