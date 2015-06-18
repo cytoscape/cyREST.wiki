@@ -1,7 +1,7 @@
 ![](http://cl.ly/XohP/logo300.png)
 
-# cyREST: a RESTful API Module for Cytoscape
-__Build your own Cytoscape workflows with R, Python, and all other popular tools__
+# cyREST: RESTful API for Cytoscape
+__Build and share your own Cytoscape workflows with R, Python, and all other popular tools__
 
 ## Updates
 * __6/14/2015__: 0.9.17 released. Layout attributes and local table columns are supported.
