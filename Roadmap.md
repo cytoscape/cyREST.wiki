@@ -22,3 +22,6 @@ cyREST is in Beta status.  As of June 2015, it has basic features including:
 * Support for more data formats
     * GraphSON
     * CSV (For POSTing table)
+
+### Publication
+(TBD)
