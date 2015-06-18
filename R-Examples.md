@@ -1,4 +1,4 @@
-![](http://www.r-project.org/Rlogo.jpg)
+![](http://chianti.ucsd.edu/~kono/images/R_logo_flat.png)
 
 ## Example Workflows in R
 Now R examples are available at separate repository:
