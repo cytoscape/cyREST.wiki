@@ -37,13 +37,7 @@ Network visualization using statistics calculated from network structure.  The e
 ### Introduction: [What is cyREST?](Introduction)
 ### [Installation](Installation-Guide)
 ### [Quick Start Guide](Quick-Start-Guide)
-### User Guide for Popular Programming Languages
-
-* [Python](Guide-for-Python-Users)
-* [R](R-Examples)
-* [JavaScript (Node.js)](https://github.com/idekerlab/cy-rest-node)
-* (More coming soon...)
-
+### [User Guide for Popular Programming Languages](Tutorials)
 ### [Complete cyREST API v1 Documentation](http://idekerlab.github.io/cyREST)
 ### [Roadmap](Roadmap)
 
