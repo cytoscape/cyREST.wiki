@@ -7,9 +7,6 @@ __Build your own Cytoscape workflows with R, Python, and all other popular tools
 * __6/14/2015__: 0.9.17 released. Layout attributes and local table columns are supported.
 * __6/9/2015__: 0.9.16 released. Now Layout parameters are accessible through API.
 * __6/5/2015__: Python wrapper (py2cytoscape) released.
-* __12/11/2014__: 0.9.7 released. cyREST opens access from external tools, i.e., accepts connection other than localhost.
-* __11/9/2014__: 0.9.6 released. TSV support for table GET method.
-* __10/14/2014__: 0.9.3 released.  This version has new Session API.
 
 [News Archive](News-Archive)
 
