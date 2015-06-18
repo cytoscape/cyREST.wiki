@@ -1,3 +1,11 @@
+# Installation Guide
+Tested on:
+
+* Mac OS X 10.10.3
+* Java 8 u45
+* Cytoscape 3.2.1
+* cyREST 0.9.17
+
 ## System Requirements
 
 * [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
