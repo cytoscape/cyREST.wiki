@@ -23,7 +23,8 @@ __Build your own Cytoscape workflows with R, Python, and all other popular tools
 [High-res version](http://cl.ly/Xemf/networkx_cytoscape.png)
 
 ![](http://cl.ly/bfUV/structure-aware-layout.png)
-Network visualization using statistics calculated from network structure.  The entire workflow is available as an [R script](https://github.com/idekerlab/cy-rest-R/blob/develop/workflow1_structure_based_visualization.R). 
+Network visualization using statistics calculated from network structure.  The entire workflow is available as an [R script](https://github.com/idekerlab/cy-rest-R/blob/develop/workflow1_structure_based_visualization.R).
+
 [High-res version](http://cl.ly/bfUV/structure-aware-layout.png)
 
 ----
