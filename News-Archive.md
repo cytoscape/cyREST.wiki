@@ -9,6 +9,9 @@
 * 1/27/2015: 0.9.10 Released.  Minor bug fix release.
 * 1/22/2015: 0.9.9 Released.  Minor bug fix version, and tested with Java 8 & Cytoscape 3.2.1
 * 12/12/2014: 0.9.8 Released.  POSTing Edge List now respects collection name.
+* __12/11/2014__: 0.9.7 released. cyREST opens access from external tools, i.e., accepts connection other than localhost.
+* __11/9/2014__: 0.9.6 released. TSV support for table GET method.
+* __10/14/2014__: 0.9.3 released.  This version has new Session API.
 * __10/6/2014__: 0.9.0 released!  It is available from [App Store](http://apps.cytoscape.org/apps/cyrest).
 * __9/30/2014__: User documents and examples have been updated!
 * __9/22/2014__: [0.9.0-beta released](https://github.com/keiono/cy-rest/releases/tag/0.9.0-beta).  This is the feature-freeze version.
