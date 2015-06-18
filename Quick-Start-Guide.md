@@ -1,32 +1,37 @@
-## Examples
-The design principle of this REST API is simple: make programmer-friendly, easy-to-use API for advanced users.  These days, almost all popular web services including Google, Twitter, and Facebook have REST API.  They are following basic RESTful API design principles and once you learn one of them, it is relatively easy to learn others because they simply map their operations on data objects to basic HTTP operations, which are __Create (POST), Read (GET), Update (PUT), and Delete (DELETE)__. 
+## Basic Examples
+The design principle of cyREST is simple: make programmer-friendly, easy-to-use REST API for Cytoscape users.  These days, almost all popular web services including Google, Twitter, and Facebook have REST API.  They are following basic RESTful API design principles and once you learn one of them, it is relatively easy to learn others because they simply map their operations on data objects to basic HTTP operations, which are __Create (POST), Read (GET), Update (PUT), and Delete (DELETE)__. 
 
 * http://codeplanet.io/principles-good-restful-api-design/
 
-Cytoscape RESTful API module is following this design principle.  Operations on Cytoscape objects are mapped to CRUD.
+cyREST follows this design principle.  Operations on Cytoscape data objects and functions are mapped to CRUD.
 
-### Examples as Raw URLs
+## API Examples
 
-#### Get data from Cytoscape (GET)
-* Get all networks as JSON
+### Get data from Cytoscape (GET)
+
+* Get all networks as a list of SUIDs
 
   ```
 GET http://localhost:1234/v1/networks
+  ```
+
+* Get Visual Style names
+
+  ```
+GET http://localhost:1234/v1/styles
+  ```
+
+* Get Visual Style named _Directed_ as JSON
+
+  ```
+GET http://localhost:1234/v1/styles/Directed
+  ```
+
+* GET list of layout algorithms
+
+  ```
+GET http://localhost:1234/v1/apply/layouts
   ``` 
-
-* Get Visual Style named _Directed_ as JSON
-
-  ```
-GET http://localhost:1234/v1/styles/Directed
-  ```
-
-* Get Visual Style named _Directed_ as JSON
-
-  ```
-GET http://localhost:1234/v1/styles/Directed
-  ```
-
-
 
 * Apply _force-directed_ layout to network with SUID 53
 
@@ -34,12 +39,11 @@ GET http://localhost:1234/v1/styles/Directed
 GET http://localhost:1234/v1/apply/layouts/force-directed/53
   ``` 
 
+### Create new objects in Cytoscape
 
-#### Create new objects in Cytoscape
-* Send network and its table as JSON
-
-  Network to be sent:
-  ```JSON
+* Send network and tables as JSON
+    * Network to be sent:
+    ```JSON
 {
       "data": {
             "name": "my network 1"
