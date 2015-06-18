@@ -12,6 +12,7 @@
 1. Start Cytoscape
 1. Open [cyREST page](http://apps.cytoscape.org/apps/cyrest) with your web browser
 1. Click ___Install___ button
+
   ![](http://chianti.ucsd.edu/~kono/images/app_store_install_button.png)
 
 ### From JAR File
@@ -19,7 +20,12 @@
 1. __Apps &rarr; App Manager &rarr;__ and click __Install from file...__
 1. Select the JAR file you just downloaded
 
-#### From Source Code
+### From Source Code
+Make sure you have:
+
+* Oracle JDK 8+
+* Apache Maven 3.3+
+
 ```
 git clone https://github.com/idekerlab/cyREST.git
 cd cyREST
@@ -27,6 +33,7 @@ mvn clean install
 ```
 
 This creates new JAR file in _target_ directory.  Then, follow the instruction in _From JAR File_ section of this document. 
+
 
 ### Test Your Installation
 1. Make sure cyREST is up and running.
