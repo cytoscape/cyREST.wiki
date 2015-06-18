@@ -9,3 +9,9 @@
 * [R](R-Examples)
 * [JavaScript (Node.js)](https://github.com/idekerlab/cy-rest-node)
 * (More coming soon...)
+
+## Workshop Materials
+We had several workshops using cyREST and other tools for 
+
+* [VIZBI 2015 Tutorial: Cytoscape, IPython, Docker and Reproducible Data Visualization Workflow](https://github.com/idekerlab/vizbi-2015) - 3/24/2015
+* [SDCSB Cytoscape Advanced Tutorial](https://github.com/idekerlab/sdcsb-advanced-tutorial/wiki) - 4/17/2015
