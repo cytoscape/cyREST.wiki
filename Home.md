@@ -4,6 +4,7 @@
 __Build and share your own Cytoscape workflows with R, Python, and all other popular tools__
 
 ## Updates
+* __6/18/2015__: User documentation updated
 * __6/14/2015__: 0.9.17 released. Layout attributes and local table columns are supported.
 * __6/9/2015__: 0.9.16 released. Now Layout parameters are accessible through API.
 * __6/5/2015__: Python wrapper (py2cytoscape) released.
@@ -37,6 +38,7 @@ Network visualization using statistics calculated from network structure.  The e
 ### [Installation](Installation-Guide)
 ### [Quick Start Guide](Quick-Start-Guide)
 ### User Guide for Popular Programming Languages
+
 * [Python](Guide-for-Python-Users)
 * [R](R-Examples)
 * [JavaScript (Node.js)](https://github.com/idekerlab/cy-rest-node)
@@ -45,13 +47,16 @@ Network visualization using statistics calculated from network structure.  The e
 ### [Complete cyREST API v1 Documentation](http://idekerlab.github.io/cyREST)
 ### [Roadmap](Roadmap)
 
+## Code Snippet Collection
+(TBD)
+
 ----
 
 ## Please Cite cyREST for project sustainability
 (TBD)
 
 ## Questions?
-Please send us your questions and comments to our [mailing list](https://groups.google.com/forum/#!forum/cytoscape-discuss).
+Please send us your questions and comments to our [mailing list](https://groups.google.com/forum/#!forum/cytoscape-discuss) or direct to me (kono at ucsd edu).
 
 ## License
 * Source Code: [The MIT license](http://opensource.org/licenses/MIT)
