@@ -18,3 +18,8 @@ We had several workshops using cyREST and other tools.  The following is the lin
 
 * [SDCSB Cytoscape Advanced Tutorial](https://github.com/idekerlab/sdcsb-advanced-tutorial/wiki) - 4/17/2015
     * [Lecture slides](http://www.slideshare.net/keiono/sdcsb-cytoscape-advanced-tutorial)
+
+### Docker
+Since you need to install a lot of applications and libraries to run typical data visualization workflows, we used Docker to build portable data analysis environment.  If you are not familiar with Docker, please read the following document:
+
+* [Docker and Data Visualization](https://github.com/idekerlab/cyREST/wiki/Docker-and-Data-Visualization)
