@@ -7,6 +7,8 @@ cyREST follows this design principle.  Operations on Cytoscape data objects and 
 
 ## API Examples
 
+### [Complete cyREST API v1 Documentation](http://idekerlab.github.io/cyREST)
+
 ### Get data from Cytoscape (GET)
 
 * Get all networks as a list of SUIDs
@@ -84,7 +86,3 @@ DELETE http://localhost:1234/v1/networks/52
   ```
 DELETE http://localhost:1234/v1/networks/52/nodes/1200
   ```
-
-
-## Complete API Documentation
-* [Cytoscpae REST API v1 documentation](REST-API-Document-V1)
