@@ -27,6 +27,8 @@ Network visualization using statistics calculated from network structure.  The e
 
 [High-res version](http://cl.ly/bfUV/structure-aware-layout.png)
 
+### [Complete cyREST API v1 Documentation](http://idekerlab.github.io/cyREST)
+
 ----
 
 ## Table of Contents
