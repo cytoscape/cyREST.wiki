@@ -14,16 +14,7 @@
 1. Click ___Install___ button
   ![](http://chianti.ucsd.edu/~kono/images/app_store_install_button.png)
 
-### **From Cytoscape App Manager: NOT WORKING NOW**
-1. Start Cytoscape
-1. Click _**Apps &rarr; App Manager**_
-1. From the list of Apps, select cyREST and click install
-
-  ![](http://cl.ly/Yttz/cyrest_install1.png)
-
-That's it!
-
-#### From JAR File
+### From JAR File
 1. Download [latest version as JAR file](https://github.com/idekerlab/cyREST/releases).
 1. __Apps &rarr; App Manager &rarr;__ and click __Install from file...__
 1. Select the JAR file you just downloaded
