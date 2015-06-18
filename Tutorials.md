@@ -10,7 +10,7 @@
 * (More coming soon...)
 
 ## Workshop Materials
-We had several workshops using cyREST and other tools for 
+We had several workshops using cyREST and other tools.  The following is the link to both lecture slides and course materials (sample code):
 
 * [VIZBI 2015 Tutorial: Cytoscape, IPython, Docker and Reproducible Data Visualization Workflow](https://github.com/idekerlab/vizbi-2015) - 3/24/2015
     * [Lecture slides](http://www.slideshare.net/keiono/vizbi-2015-tutorial-cytoscape-ipython-docker-and-reproducible-network-data-visualization-workflows)
