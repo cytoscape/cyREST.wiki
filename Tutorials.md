@@ -4,10 +4,11 @@
 ![](http://chianti.ucsd.edu/~kono/images/R_logo_flat.png)
 ![](http://chianti.ucsd.edu/~kono/images/nodejs_logo.png)
 
-* [Python](Guide-for-Python-Users)
-* [R](R-Examples)
-* [JavaScript (Node.js)](https://github.com/idekerlab/cy-rest-node)
-* (More coming soon...)
+### [Python](Guide-for-Python-Users)
+### [R](R-Examples)
+### [JavaScript (Node.js)](https://github.com/idekerlab/cy-rest-node)
+
+(More coming soon...)
 
 ## Workshop Materials
 We had several workshops using cyREST and other tools.  The following is the link to both lecture slides and course materials (sample code):
