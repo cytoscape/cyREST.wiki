@@ -1,9 +1,12 @@
 ![](http://cl.ly/XohP/logo300.png)
 
-# cyREST: RESTful API for Cytoscape
-__A new way to access Cytoscape from your favorite tools__
+# cyREST: a RESTful API Module for Cytoscape
+__Build your own Cytoscape workflows with R, Python, and all other popular tools__
 
-## News
+## Updates
+* __6/14/2015__: 0.9.17 released. Layout attributes and local table columns are supported.
+* __6/9/2015__: 0.9.16 released. Now Layout parameters are accessible through API.
+* __6/5/2015__: Python wrapper (py2cytoscape) released.
 * __12/11/2014__: 0.9.7 released. cyREST opens access from external tools, i.e., accepts connection other than localhost.
 * __11/9/2014__: 0.9.6 released. TSV support for table GET method.
 * __10/14/2014__: 0.9.3 released.  This version has new Session API.
@@ -12,7 +15,7 @@ __A new way to access Cytoscape from your favorite tools__
 
 ## Quick Introduction
 **With cyREST, you can:**
-* Exchange data between [Cytoscape](http://www.cytoscape.org/) and [IPython Notebook](http://ipython.org/notebook.html)
+* Access [Cytoscape](http://www.cytoscape.org/) data objects from [IPython/Jupyter Notebook](http://ipython.org/notebook.html)
 * Directly visualize network data stored as [igraph](http://igraph.org/redirect.html) object in R session
 * Script your workflow in your favorite programming languages
 
