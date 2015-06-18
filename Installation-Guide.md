@@ -5,8 +5,16 @@
     * [Latest Cytoscape 3.3 nightly build](http://code.cytoscape.org/jenkins/job/cytoscape-3-gui-distribution/lastSuccessfulBuild/org.cytoscape.distribution$cytoscape/)
 
 ## Installation
+# WARNING: App Manager Bug
+### There is a known bug in App Manager and you cannot install cyREST version 0.9.10+ from the menu.  You need to use App Store's Install button instead to install latest version of cyREST.
 
-### **From Cytoscape App Store (Recommended)**
+### From Cytoscape App Store
+1. Start Cytoscape
+1. Open [cyREST page](http://apps.cytoscape.org/apps/cyrest) with your web browser
+1. Click ___Install___ button
+  ![](http://chianti.ucsd.edu/~kono/images/app_store_install_button.png)
+
+### **From Cytoscape App Manager: NOT WORKING NOW**
 1. Start Cytoscape
 1. Click _**Apps &rarr; App Manager**_
 1. From the list of Apps, select cyREST and click install
