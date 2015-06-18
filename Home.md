@@ -31,7 +31,7 @@ Network visualization using statistics calculated from network structure.  The e
 
 ## Table of Contents
 
-#### [Introduction: What is cyREST?](Introduction)
+#### Introduction: [What is cyREST?](Introduction)
 #### [Installation](Installation-Guide)
 #### [Quick Start Guide](Quick-Start-Guide)
 #### User Guide for Popular Programming Languages
