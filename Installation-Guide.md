@@ -1,14 +1,8 @@
 ## System Requirements
 
-* [Java 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
-    * __cyREST is not fully tested on Java 8__.  Please use latest version of Java 7 for now.
-* [Cytoscape 3.1.1 and later](http://www.cytoscape.org/download.php)
-    * **Cytoscape 3.2.0 is recommended**
-
-##### Notes for Java 8 Users
-The nightly build of Cytoscape supports Java 8.  If you want to use cyREST with Java 8, please download the nightly build.
-
-* [Latest Cytoscape 3.3 nightly build](http://code.cytoscape.org/jenkins/job/cytoscape-3-gui-distribution/lastSuccessfulBuild/org.cytoscape.distribution$cytoscape/)
+* [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* [Cytoscape 3.2.1 and later](http://www.cytoscape.org/download.php)
+    * [Latest Cytoscape 3.3 nightly build](http://code.cytoscape.org/jenkins/job/cytoscape-3-gui-distribution/lastSuccessfulBuild/org.cytoscape.distribution$cytoscape/)
 
 ## Installation
 
