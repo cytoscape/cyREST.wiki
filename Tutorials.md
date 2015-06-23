@@ -4,6 +4,8 @@
 ![](http://chianti.ucsd.edu/~kono/images/R_logo_flat.png)
 ![](http://chianti.ucsd.edu/~kono/images/nodejs_logo.png)
 
+## Window Users: Some of the examples may not work on Windows.  In that case, please use our Docker container.
+
 ### [Python](Guide-for-Python-Users)
 ### [R](R-Examples)
 ### [JavaScript (Node.js)](https://github.com/idekerlab/cy-rest-node)
