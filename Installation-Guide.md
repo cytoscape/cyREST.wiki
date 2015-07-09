@@ -48,6 +48,8 @@ This creates new JAR file in _target_ directory.  Then, follow the instruction i
 
 
 ### Test Your Installation
+# WARNING: Make sure you have Java 8 on your machine
+
 1. Make sure cyREST is up and running.
   * Click Apps &rarr; AppManager
   * Click **Currently Installed** tab
