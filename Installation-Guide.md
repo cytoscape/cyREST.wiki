@@ -4,17 +4,21 @@ Tested on:
 * Mac OS X 10.10.3
 * __Java 8 u45__
 * Cytoscape 3.2.1
-* cyREST 0.9.17
+* cyREST 1.1.0
 
 ## System Requirements
 
-* [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-* [Cytoscape 3.2.1 and later](http://www.cytoscape.org/download.php)
-    * [Latest Cytoscape 3.3 nightly build](http://code.cytoscape.org/jenkins/job/cytoscape-3-gui-distribution/lastSuccessfulBuild/org.cytoscape.distribution$cytoscape/)
+### [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+### [Cytoscape 3.2.1 and later](http://www.cytoscape.org/download.php)
+* Or [Latest Cytoscape 3.3 nightly build](http://code.cytoscape.org/jenkins/job/cytoscape-3-gui-distribution/lastSuccessfulBuild/org.cytoscape.distribution$cytoscape/)
 
 ## Installation
-# WARNING: App Manager Bug
-### There is a known bug in App Manager and you cannot install cyREST version 0.9.10+ from the menu.  You need to use App Store's Install button instead to install latest version of cyREST.
+
+### From App Manager
+1. Start Cytoscape
+1. _Apps &rarr; App Manager_ 
+1. Select cyREST
+1. Click install
 
 ### From Cytoscape App Store
 1. Start Cytoscape
