@@ -2,7 +2,7 @@
 Tested on:
 
 * Mac OS X 10.10.3
-* Java 8 u45
+* __Java 8 u45__
 * Cytoscape 3.2.1
 * cyREST 0.9.17
 
