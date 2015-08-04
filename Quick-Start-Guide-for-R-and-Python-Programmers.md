@@ -1,5 +1,3 @@
-# Quick Start Guide for Impatient Coders
-
 ## Setup
 
 ### What you need to start using cyREST
