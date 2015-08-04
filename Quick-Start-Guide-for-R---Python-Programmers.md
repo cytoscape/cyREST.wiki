@@ -6,4 +6,4 @@
 
 * Java **8** (REQUIRED!)
 * Cytoscape 3.2.1+
-* cyREST ([Installation Guide]())
+* cyREST ([Installation Guide](Installation-Guide#from-app-manager))
