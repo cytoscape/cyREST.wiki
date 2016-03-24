@@ -10,7 +10,6 @@ Tested on:
 
 ### [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 ### [Cytoscape 3.2.1 and later](http://www.cytoscape.org/download.php)
-* Or [Latest Cytoscape 3.3 nightly build](http://code.cytoscape.org/jenkins/job/cytoscape-3-gui-distribution/lastSuccessfulBuild/org.cytoscape.distribution$cytoscape/)
 
 ## Installation
 
