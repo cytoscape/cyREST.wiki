@@ -3,9 +3,10 @@
 # cyREST: RESTful API for Cytoscape
 __Build and share your own Cytoscape workflows with R, Python, and all other popular tools__
 
-# Java 8 is REQUIRED for this App!
+# This is a Cytoscape Core feature.  You don't have to install this app separately.
 
 ## Updates
+* __5/20/2016__: Tutorial added (Using server/cloud/clusters to control Cytoscape)
 * __6/18/2015__: User documentation updated
 * __6/14/2015__: 0.9.17 released. Layout attributes and local table columns are supported.
 * __6/9/2015__: 0.9.16 released. Now Layout parameters are accessible through API.
