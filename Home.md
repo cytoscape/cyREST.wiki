@@ -1,6 +1,6 @@
 ![](http://cl.ly/XohP/logo300.png)
 
-# cyREST: RESTful API for Cytoscape
+# _cyREST_: RESTful API for Cytoscape
 __Build and share your own Cytoscape workflows with R, Python, and all other standard tools__
 
 ## Important
@@ -15,12 +15,14 @@ cyREST is a *Cytoscape Core app*.  You don't have to install this app separately
 
 [News Archive](News-Archive)
 
-## Quick Introduction
+## Quick Introduction and Examples
+
 **With cyREST, you can:**
 * Obtain, create, update, and delete [Cytoscape](http://www.cytoscape.org/) data objects from [Jupyter Notebook](http://jupyter.org/)
 * Directly visualize network data stored as [igraph](http://igraph.org/redirect.html) object in R session
 * Script your workflows in your favorite programming languages
 
+#### Samples
 ![R+Cytoscape](http://cl.ly/WvA4/cytoscape-R-igraph-sample.png)
 [High-res version](http://cl.ly/WvA4/cytoscape-R-igraph-sample.png)
 
