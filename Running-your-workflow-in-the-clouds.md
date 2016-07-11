@@ -1,10 +1,10 @@
 ![](./images/cyrest-cloud.png)
 
-## Running your workflows on servers
+## Running your workflows on remote servers
 
-For some use cases, your laptop is not powerful enough to analyze large data sets.  If you want to use Cytoscape to visualize the results from complex data analysis pipeline, this is the setup you need.  You can use your private servers or commercial cloud services to perform such analysis and can use Cytoscape as a frontend for such workflows.
+For some use cases, your laptop is not powerful enough to analyze your large data sets.  If you want to use Cytoscape to visualize the results from your complex data analysis pipelines, this is the setup you need.  You can use your private servers or commercial cloud services to perform such analysis and can use Cytoscape as a frontend for your workflows.
 
-In this document, I will show you how to setup your workspace using Cytoscape and Jupyter Notebook running in clouds. 
+In this document, I will show you how to setup your workspace using Cytoscape on your workstation and Jupyter Notebook running in the clouds. 
 
 ## How it works
 The figure above is the overview of the setup.  On your laptop, you need to run two client applications:
