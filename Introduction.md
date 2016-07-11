@@ -17,10 +17,15 @@ If you have similar problems like above, this is the tool for you.  __cyREST__ i
 ## Target Users
 
 ![ipython-sample1](http://cl.ly/Wfcn/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202014-07-21%209.09.53.png)
+**Fig. 1: Sample notebook calling Cytoscape data objects via cyREST**
 
 __cyREST__ provides a new way to control Cytoscape for users who regularly use data analysis platforms like [RStudio](http://www.rstudio.com/) or [Jupyter Notebook](http://jupyter.org/).  The module adds low-level access to Cytoscape public API via REST.  Therefore, to take advantage of cyREST, you need to know at least one programming language.  However, we are going to provide many code snippets and examples to help beginners.  The API itself is language-agnostic and you can use any programming languages including Perl, Lisp, C/C++, JavaScript, etc.  In data analysis community, R and Python are the two most popular programming languages and we will provide wrappers for them to reduce the amount of boilerplate code.  
 
 ## Design Goals
+
+![](https://cl.ly/1w0u2N2T2d3a/cyrest2.png)
+**Fig. 2: Sample cyREST call from command line interface using [curl](https://curl.haxx.se/) and [jq](https://stedolan.github.io/jq/)**
+
 We applied modern RESTful API design principles and users can perform [CRUD operations](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) on Cytoscape data objects: Network, Table, and Visual Style.
 
 The goal of this project is providing a __complete set of low-level API to access Cytoscape data objects programmatically from virtually all kinds of programming languages exist today__.  With cyREST, advanced users have new way to use Cytoscape in large data analysis and visualization workflows and they do not have to click the icons hundreds of times!  
@@ -28,7 +33,7 @@ The goal of this project is providing a __complete set of low-level API to acces
 ### Long-Term Goal: Cytoscape CI
 
 ![](http://cl.ly/WvxY/cytoscape-ci.png)
-**Fig. 1: Overview of the Cytoscape CI**
+**Fig. 3: Overview of the Cytoscape CI**
 
 This module will be a part of our larger ecosystem, called ***Cytoscape Cyberinfrastructure (CI)***.  Eventually, we will add a new layer to the existing Cytoscape ecosystem to make it available to people.
 
