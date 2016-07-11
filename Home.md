@@ -1,6 +1,9 @@
 ![](http://cl.ly/XohP/logo300.png)
 
 # _cyREST_: RESTful API for Cytoscape
+
+![](https://cl.ly/2j3U0b2u1E1h/cyrest0.png)
+
 __Build and share your own Cytoscape workflows with R, Python, and all other standard tools__
 
 ## Important: Read this section first!
