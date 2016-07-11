@@ -1,4 +1,9 @@
 # Installation Guide
+
+# This page is obsolete.  You don't have to install cyREST separately anymore since it's a part of Cytoscape Core distribution.
+
+----
+
 Tested on:
 
 * Mac OS X 10.10.3
