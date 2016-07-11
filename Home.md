@@ -4,9 +4,7 @@
 __Build and share your own Cytoscape workflows with R, Python, and all other standard tools__
 
 ## Important
-cyREST is a *Cytoscape Core app* and you don't have to install it separately.  However, when the new version of cyREST is available, you can upgrade it anytime from [Cytoscape App Store](http://apps.cytoscape.org/apps/cyrest).
-
-----
+cyREST is a *Cytoscape Core app* and **you don't have to install it separately**.  However, when the new version of cyREST is available, you can upgrade it anytime from [Cytoscape App Store](http://apps.cytoscape.org/apps/cyrest).
 
 ## cyREST Publication
 
