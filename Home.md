@@ -53,9 +53,10 @@ Network visualization using statistics calculated from network structure.  The e
 
 ### Introduction
 * [What is cyREST?](Introduction)
+* Samples and descriptions at [Cytoscape App Store](http://apps.cytoscape.org/apps/cyrest)
 
 ### Before you start...
-* [Setup Guide](Setup-Guide)
+* [Setup Guide](Setup-Guide) (Updated on 7/11/2016)
 
 ### Basic User Guide
 * [Quick Start Guide](Quick-Start-Guide)
