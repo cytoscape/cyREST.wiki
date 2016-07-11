@@ -21,16 +21,22 @@ If you have similar problems like above, this is the tool for you.  __cyREST__ i
 __cyREST__ provides a new way to control Cytoscape for users who regularly use data analysis platforms like [RStudio](http://www.rstudio.com/) or [Jupyter Notebook](http://jupyter.org/).  The module adds low-level access to Cytoscape public API via REST.  Therefore, to take advantage of cyREST, you need to know at least one programming language.  However, we are going to provide many code snippets and examples to help beginners.  The API itself is language-agnostic and you can use any programming languages including Perl, Lisp, C/C++, JavaScript, etc.  In data analysis community, R and Python are the two most popular programming languages and we will provide wrappers for them to reduce the amount of boilerplate code.  
 
 ## Design Goals
-We applied modern RESTful API design principles and users perform [CRUD operations](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) on Cytoscape data objects: Network, Table, and Visual Style.
+We applied modern RESTful API design principles and users can perform [CRUD operations](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) on Cytoscape data objects: Network, Table, and Visual Style.
 
-The goal of this project is providing a __complete set of low-level API to access Cytoscape data objects programmatically from virtually all programming languages__.  Now advanced users have new way to use Cytoscape in large data analysis and visualization workflows and they do not have to click the icons hundreds of times!  
+The goal of this project is providing a __complete set of low-level API to access Cytoscape data objects programmatically from virtually all kinds of programming languages exist today__.  With cyREST, advanced users have new way to use Cytoscape in large data analysis and visualization workflows and they do not have to click the icons hundreds of times!  
 
 ### Long-Term Goal: Cytoscape CI
 
 ![](http://cl.ly/WvxY/cytoscape-ci.png)
+**Fig. 1: Overview of the Cytoscape CI**
 
-This module will be a part of our larger future plan, called Cytoscape Cyberinfrastructure (CI).  Cytoscape will be a part of larger, scalable workflows.
+This module will be a part of our larger ecosystem, called ***Cytoscape Cyberinfrastructure (CI)***.  Eventually, we will add a new layer to the existing Cytoscape ecosystem to make it available to people.
 
+### More backgrounds about Cytoscape CI
+* [Cytoscape CI Wiki](https://github.com/CyComponent/CyWiki)
+* **Modernization of the Cytoscape Ecosystem** (ISMB 2016 SIG - Presentation at [BOSC](https://www.open-bio.org/wiki/BOSC_2016))
+    * [Slides](http://f1000research.com/slides/5-1661)
+    * [Poster](http://f1000research.com/posters/5-1662)
 
 ### We Need Your Feedback!
-__This project is in beta status and we need your feedback to cover most of your real-world use cases.  Please send us your comments about current API design.__  Please send your questions to our mailing list or directly to me (kono at ucsd edu).
+__This project is ready for real world projects and we need your feedback to cover your real-world use cases.  Please send us your comments and feature requests to us.__  If you have any questions, please send them to our [mailing list](https://groups.google.com/forum/#!forum/cytoscape-discuss) or directly to me (kono at ucsd edu).
