@@ -40,8 +40,12 @@ Network visualization using statistics calculated from network structure.  The e
 
 ## Table of Contents
 
-### Introduction: [What is cyREST?](Introduction)
-### [Installation](Installation-Guide)
+### Introduction
+* [What is cyREST?](Introduction)
+
+### Before you start...
+* [Setup Guide](Setup-Guide)
+
 ### [Quick Start Guide](Quick-Start-Guide)
 ### [Tutorials](Tutorials)
 ### [Complete cyREST API v1 Documentation](http://idekerlab.github.io/cyREST)
