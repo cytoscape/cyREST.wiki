@@ -1,9 +1,10 @@
 ![](http://cl.ly/XohP/logo300.png)
 
 # cyREST: RESTful API for Cytoscape
-__Build and share your own Cytoscape workflows with R, Python, and all other popular tools__
+__Build and share your own Cytoscape workflows with R, Python, and all other standard tools__
 
-# This is a Cytoscape Core feature.  You don't have to install this app separately.
+## Important
+cyREST is a *Cytoscape Core app*.  You don't have to install this app separately.  However, when the new version is available, you can upgrade it anytime from [Cytoscape App Store](http://apps.cytoscape.org/apps/cyrest).
 
 ## Updates
 * __5/20/2016__: Tutorial added (Using server/cloud/clusters to control Cytoscape)
@@ -16,9 +17,9 @@ __Build and share your own Cytoscape workflows with R, Python, and all other pop
 
 ## Quick Introduction
 **With cyREST, you can:**
-* Access [Cytoscape](http://www.cytoscape.org/) data objects from [IPython/Jupyter Notebook](http://ipython.org/notebook.html)
+* Obtain, create, update, and delete [Cytoscape](http://www.cytoscape.org/) data objects from [Jupyter Notebook](http://jupyter.org/)
 * Directly visualize network data stored as [igraph](http://igraph.org/redirect.html) object in R session
-* Script your workflow in your favorite programming languages
+* Script your workflows in your favorite programming languages
 
 ![R+Cytoscape](http://cl.ly/WvA4/cytoscape-R-igraph-sample.png)
 [High-res version](http://cl.ly/WvA4/cytoscape-R-igraph-sample.png)
@@ -26,10 +27,10 @@ __Build and share your own Cytoscape workflows with R, Python, and all other pop
 ![](http://cl.ly/Xemf/networkx_cytoscape.png)
 [High-res version](http://cl.ly/Xemf/networkx_cytoscape.png)
 
-![](http://cl.ly/bfUV/structure-aware-layout.png)
+![](http://f.cl.ly/items/4422150d2C1v1S2H2U2O/structure-aware-layout.png)
 Network visualization using statistics calculated from network structure.  The entire workflow is available as an [R script](https://github.com/idekerlab/cy-rest-R/blob/develop/workflow1_structure_based_visualization.R).
 
-[High-res version](http://cl.ly/bfUV/structure-aware-layout.png)
+[High-res version](http://f.cl.ly/items/4422150d2C1v1S2H2U2O/structure-aware-layout.png)
 
 ### [Complete cyREST API v1 Documentation](http://idekerlab.github.io/cyREST)
 
