@@ -4,9 +4,9 @@
 __Build and share your own Cytoscape workflows with R, Python, and all other standard tools__
 
 ## Important
-cyREST is a *Cytoscape Core app*.  You don't have to install this app separately.  However, when the new version is available, you can upgrade it anytime from [Cytoscape App Store](http://apps.cytoscape.org/apps/cyrest).
+cyREST is a *Cytoscape Core app* and you don't have to install it separately.  However, when the new version of cyREST is available, you can upgrade it anytime from [Cytoscape App Store](http://apps.cytoscape.org/apps/cyrest).
 
-## Updates
+## News:
 * __7/11/2016__: New [setup guide](Setup-Guide) is available 
 * __5/20/2016__: Tutorial added (Using server/cloud/clusters to control Cytoscape)
 * __6/18/2015__: User documentation updated
@@ -47,18 +47,25 @@ Network visualization using statistics calculated from network structure.  The e
 ### Before you start...
 * [Setup Guide](Setup-Guide)
 
-### [Quick Start Guide](Quick-Start-Guide)
-### [Tutorials](Tutorials)
-### [Complete cyREST API v1 Documentation](http://idekerlab.github.io/cyREST)
-### [Roadmap](Roadmap)
+### Basic User Guide
+* [Quick Start Guide](Quick-Start-Guide)
+* [Tutorials](Tutorials)
+
+### Advanced User Guide
+* 
+* Calling cyREST from your services (TBD)
+
+### Reference
+* [Complete cyREST API v1 Documentation](http://idekerlab.github.io/cyREST)
+
+###  
+[Roadmap](Roadmap)
 
 ## Code Snippet Collection
 (TBD)
 
 ----
 
-## Please Cite cyREST for project sustainability
-(TBD)
 
 ## Questions?
 Please send us your questions and comments to our [mailing list](https://groups.google.com/forum/#!forum/cytoscape-discuss) or direct to me (kono at ucsd edu).
