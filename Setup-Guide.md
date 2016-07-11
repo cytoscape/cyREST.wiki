@@ -5,7 +5,7 @@ Since Cytoscape 3.3.0, cyREST is a part of Cytoscape core distribution and you d
 Once you install the latest version of Cytoscape, you can use cyREST out of the box.  You don't have to install any additional software.
 
 * [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-* [Cytoscape 3.3.0 and later](http://www.cytoscape.org/download.php)
+* [Cytoscape 3.3.0 or later](http://www.cytoscape.org/download.php)
 
 ## Test cyREST
 Checking cyREST is active or not is very simple.  You just need a web browser to test it: 
