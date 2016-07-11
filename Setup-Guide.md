@@ -1,4 +1,4 @@
-## Setup
+## cyREST is a *Core App*
 Since Cytoscape 3.3.0, cyREST is a part of Cytoscape core distribution and you don't have to install it separately.
 
 ### System Requirements
