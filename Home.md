@@ -7,6 +7,7 @@ __Build and share your own Cytoscape workflows with R, Python, and all other sta
 cyREST is a *Cytoscape Core app*.  You don't have to install this app separately.  However, when the new version is available, you can upgrade it anytime from [Cytoscape App Store](http://apps.cytoscape.org/apps/cyrest).
 
 ## Updates
+* __7/11/2016__: New [setup guide](Setup-Guide) is available 
 * __5/20/2016__: Tutorial added (Using server/cloud/clusters to control Cytoscape)
 * __6/18/2015__: User documentation updated
 * __6/14/2015__: 0.9.17 released. Layout attributes and local table columns are supported.
