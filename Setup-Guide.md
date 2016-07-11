@@ -104,4 +104,6 @@ You can also change the port number by passing a command-line argument when you 
 
 
 ## For Advanced Users: Pitfalls
-If you are running all of your applications, Cytoscape, Jupyter Notebook, RStudio, etc, in the same machine, you can skip this section.  However, in some cases, you want to run Cytoscape on your workstation for data visualization, and perform data analysis pipelines 
+If you are running all of your applications, including Cytoscape, Jupyter Notebook, RStudio, etc, in the same machine, you can skip this section.  However, in some cases, you want to run Cytoscape on your workstation for data visualization, and perform data analysis pipelines on AWS or your private clusters.  In that case, you may need to change some port settings and firewall configurations to make them talk to each other.  Please lead the following document to learn how to use such setup. 
+
+* [cyREST and Cloud Computing]()
