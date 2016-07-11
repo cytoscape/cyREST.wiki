@@ -55,4 +55,7 @@ If you cannot use Cytoscape from your server, it maybe a firewall problem.  Make
 
 * Laptop IP address passed to REST client is correct
 * Port 1234 (or port number you specified in the properties in Cytoscape) is open on your laptop
-* Your server can access remote machines 
+* Your server can access remote machines
+
+### Changing cyREST port
+If you need to change the cyREST port number, please [follow this instruction](Setup-Guide#changing-port-number-from-command-line). 
