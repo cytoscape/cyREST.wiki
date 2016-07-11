@@ -27,7 +27,7 @@ cyREST is a *Cytoscape Core app*.  You don't have to install this app separately
 ![](http://cl.ly/Xemf/networkx_cytoscape.png)
 [High-res version](http://cl.ly/Xemf/networkx_cytoscape.png)
 
-![](http://f.cl.ly/items/4422150d2C1v1S2H2U2O/structure-aware-layout.png)
+![](https://cl.ly/bfUV/structure-aware-layout.png)
 Network visualization using statistics calculated from network structure.  The entire workflow is available as an [R script](https://github.com/idekerlab/cy-rest-R/blob/develop/workflow1_structure_based_visualization.R).
 
 [High-res version](http://f.cl.ly/items/4422150d2C1v1S2H2U2O/structure-aware-layout.png)
