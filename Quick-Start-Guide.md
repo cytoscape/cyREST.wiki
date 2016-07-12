@@ -1,13 +1,11 @@
 ## Basic Examples
-The design principle of cyREST is simple: make programmer-friendly, easy-to-use REST API for Cytoscape users.  These days, almost all popular web services including Google, Twitter, and Facebook have REST API.  They are following basic RESTful API design principles and once you learn one of them, it is relatively easy to learn others because they simply map their operations on data objects to basic HTTP operations, which are __Create (POST), Read (GET), Update (PUT), and Delete (DELETE)__. 
+The design principle of cyREST is simple: programmer-friendly, easy-to-use RESTful API for Cytoscape users.  These days, almost all popular web services including Google, Twitter, and Facebook have REST API.  They are following basic RESTful API design principles and once you learn one of them, it is relatively easy to learn others because they simply map their operations on data objects to basic HTTP operations, which are __Create (POST), Read (GET), Update (PUT), and Delete (DELETE)__. 
 
 * http://codeplanet.io/principles-good-restful-api-design/
 
-cyREST follows this design principle.  Operations on Cytoscape data objects and functions are mapped to CRUD.
+cyREST follows this design principle.  All operations on Cytoscape data objects and functions are mapped to CRUD.
 
 ## API Examples
-
-### [Complete cyREST API v1 Documentation](http://idekerlab.github.io/cyREST)
 
 ### Get data from Cytoscape (GET)
 
@@ -86,3 +84,6 @@ DELETE http://localhost:1234/v1/networks/52
   ```
 DELETE http://localhost:1234/v1/networks/52/nodes/1200
   ```
+
+### References
+* **[Complete cyREST API v1 Documentation](http://idekerlab.github.io/cyREST)**
