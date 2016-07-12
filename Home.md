@@ -34,7 +34,7 @@ __Ono, Keiichiro, et al. "[CyREST: Turbocharging Cytoscape Access for External T
 * Directly visualize network data stored as [igraph](http://igraph.org/redirect.html) object in R session
 * Script your workflows in your favorite programming languages
 
-### Feature Highlights
+### Highlights
 
 ![](https://cl.ly/2C2e1G321L1h/lang-logo.svg)
 
