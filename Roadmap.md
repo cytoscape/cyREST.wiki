@@ -34,9 +34,14 @@ Current cyREST version is 3.3.4.  As of July 2016, it has basic features includi
 (TBD)
 
 ### Documentation
+* Use [Swagger](http://swagger.io/) for API documentation
+
 (TBD)
 
 ### Snippets and Examples
+* Python
+* R
+
 (TBD)
 
 ### Publication
