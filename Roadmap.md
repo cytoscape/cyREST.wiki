@@ -1,18 +1,25 @@
 # cyREST Roadmap
 
-## Status
+## History
 * 7/11/2016 - Future version planning start
+
+## Status
+* **cyREST version: [3.3.4](http://apps.cytoscape.org/apps/cyrest)**
+* **REST API version: v1** 
 
 ## Current API Status
  * [API implementation status as Google Doc](https://docs.google.com/spreadsheets/d/1TS7iXc0BUa3aPuJJ6UutR7UD0YSRkSVVn4LOUo9F2x8/edit?usp=sharing)
 
 ## Status
-Current cyREST version is 3.3.4.  As of July 2016, it has basic features including:
+As of July 2016, cyREST has access to Cytoscape core features including:
 
-* Stable API to access basic Cytoscape data objects
+* API to access basic Cytoscape data objects:
     * CyNetworks
+        * Nodes
+        * Edges
     * CyTables
     * Visual Styles
+    * Groups
 * API to execute basic Cytoscape tasks:
     * Apply Visual Style
     * Apply layouts
@@ -21,28 +28,38 @@ Current cyREST version is 3.3.4.  As of July 2016, it has basic features includi
 
 ## Future Plan
 
-### API Update
-* CX support
-    * Make CX as the primary data format
-* Support for more data formats
+### **URGENT**: Fix URL loading bug
+Current version ***cannot load any remote data sources without correct extension***.  This requires update to the core.
+
+### CX Support
+We need to make CX as the primary data format for network data exchange.  Cytoscape.js format will be supported in the future versions, but mainly for data visualization.
+
+### Service caller injection
+
+### Support for more data formats
     * CSV (For POSTing table)
 * Collection API
 
-### API V2
+### API V2 (TBD)
 * Command API
-    * JSON output
-(TBD)
+    * JSON output for all commands instead of human-readable HTML!
 
 ### Documentation
 * Use [Swagger](http://swagger.io/) for API documentation
-
-(TBD)
+* Consolidate examples and API documents
+    * Currently, API documentation is limited.  Some of the parameters, especially for POST and PUT, are still not clear for first time users.
+    * In short, we need something like [this](http://mygene.info/v2/api/#MyGene.info-gene-query-service-GET-Gene-query-service)
+    * Summer student's project?
 
 ### Snippets and Examples
-* Python
-* R
-
-(TBD)
+* This is the summer student's project
+* Write more biology-oriented workflows using 3rd party tools
+* **Cookbook** - Maybe integrated with Swagger API document
+* Target Languages
+    * Python
+    * R
+    * JavaScript
+        * This is necessary if we support menu injection from web applications
 
 ### Publication
 * [Done!](http://f1000research.com/articles/4-478/v1)
