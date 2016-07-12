@@ -77,7 +77,7 @@ Network visualization using statistics calculated from network structure.  The e
 * [Tutorials](Tutorials)
 
 ### Advanced User Guide
-* [Building reproducible workflows with cyREST, Jupyter Notebook and Docker]()
+* [Building reproducible workflows with cyREST, Jupyter Notebook and Docker](Reproducible-workflows-with-Docker)
 * [cyREST and Clouds](Running-your-workflow-in-the-clouds)
 * Calling cyREST from your services (TBD)
 
