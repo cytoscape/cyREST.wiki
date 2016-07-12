@@ -5,7 +5,10 @@ The design principle of cyREST is simple: programmer-friendly, easy-to-use RESTf
 
 cyREST follows this design principle.  All operations on Cytoscape data objects and functions are mapped to CRUD.
 
-## API Examples
+## Examples
+
+### Before you try...
+Of course, you can use web browsers like Chrome to test cyREST, but commands other than **GET** cannot be issued from browsers.  I strongly recommend to use [curl](https://curl.haxx.se/) and [jq](https://stedolan.github.io/jq/) to play with the basic cyREST API.  Once you learn basics, you can use your favorite programming languages to write your real workflows.
 
 ### Get data from Cytoscape (GET)
 
