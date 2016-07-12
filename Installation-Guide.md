@@ -1,6 +1,8 @@
 # Installation Guide
 
-# This page is obsolete.  You don't have to install cyREST separately anymore since it's a part of Cytoscape Core distribution.
+----
+
+# This page is obsolete.  Please read [this](Setup-Guide) instead
 
 ----
 
