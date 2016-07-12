@@ -34,15 +34,17 @@ Current version ***cannot load any remote data sources without correct extension
 ### CX Support
 We need to make CX as the primary data format for network data exchange.  Cytoscape.js format will be supported in the future versions, but mainly for data visualization.
 
-### Service caller injection
+### Collection (Root Network) API
+* Experimental version is available
+* Review and merge to the next release
 
 ### Support for more data formats
-    * CSV (For POSTing table)
-* Collection API
+* CSV/TSV (POST/PUT tables and networks)
 
 ### API V2 (TBD)
 * Command API
     * JSON output for all commands instead of human-readable HTML!
+    * Requires review of new JSON structure for passing parameters to command
 
 ### Documentation
 * Use [Swagger](http://swagger.io/) for API documentation
