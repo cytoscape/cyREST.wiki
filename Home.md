@@ -91,6 +91,10 @@ Network visualization using statistics calculated from network structure.  The e
 ### Code Snippet Collection
 (TBD)
 
+* R
+* Python
+* JavaScript
+
 ----
 
 ## Questions?
