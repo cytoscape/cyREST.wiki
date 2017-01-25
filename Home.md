@@ -83,7 +83,7 @@ Network visualization using statistics calculated from network structure.  The e
 
 ### References
 * cyREST paper: [CyREST: Turbocharging Cytoscape Access for External Tools via a RESTful API](http://f1000research.com/articles/4-478/v1)
-* **[cyREST API v1 Reference Documentation](http://idekerlab.github.io/cyREST)**
+* **[cyREST API v1 Reference Documentation](http://cytoscape.github.io/cyREST/)**
 
 ### Roadmap
 * [Roadmap](Roadmap) (as of July 2016)
