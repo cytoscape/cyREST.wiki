@@ -98,7 +98,7 @@ Network visualization using statistics calculated from network structure.  The e
 ----
 
 ## Questions?
-Please send us your questions and comments to our [mailing list](https://groups.google.com/forum/#!forum/cytoscape-discuss) or direct to me (kono at ucsd edu).
+Please send us your feature suggestions, questions and comments to our [mailing list](https://groups.google.com/forum/#!forum/cytoscape-app-dev) or direct to me (kono at ucsd edu).
 
 ## License
 * Source Code: [The MIT license](http://opensource.org/licenses/MIT)
