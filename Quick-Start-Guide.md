@@ -1,3 +1,9 @@
+---
+
+### This document is here for legacy information. For the more recent info, please refer to [Trying Automation](https://github.com/cytoscape/cytoscape-automation/wiki/Trying-Automation) in the Cytoscape Automation Wiki.
+
+---
+
 ## Basic Examples
 The design principle of cyREST is simple: programmer-friendly, easy-to-use RESTful API for Cytoscape users.  These days, almost all popular web services including Google, Twitter, and Facebook have REST API.  They are following basic RESTful API design principles and once you learn one of them, it is relatively easy to learn others because they simply map their operations on data objects to basic HTTP operations, which are __Create (POST), Read (GET), Update (PUT), and Delete (DELETE)__. 
 
