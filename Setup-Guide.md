@@ -112,3 +112,5 @@ You can also change the port number by passing a command-line argument when you 
 1. Use browser/curl/etc. to access the port 8080 to make sure you can access Cytoscape from the new port, as described [here](#testing-cyrest).
 
 ## Additional Info
+
+For more advanced topics in using cyREST, such as the integration with scripting languages such as R and Python, and adding Cytoscape Automation to Cytoscape Apps, please visit the [Cytoscape Automation repository](https://github.com/cytoscape/cytoscape-automation). 
