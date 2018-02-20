@@ -1,3 +1,9 @@
+---
+
+### This page is here for legacy information. For more recent info on accessing Cytoscape through R, Python, or node.js, please refer to the [Cytoscape Automation Repository](https://github.com/cytoscape/cytoscape-automation).
+
+---
+
 ## User Guide for Popular Platforms
 
 ![](http://chianti.ucsd.edu/~kono/images/Python_logo.png)
