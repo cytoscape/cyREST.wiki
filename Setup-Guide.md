@@ -1,14 +1,19 @@
-## cyREST is a *Core App*
-Since Cytoscape 3.3.0, cyREST is a part of Cytoscape core distribution and you don't have to install it separately.
+## CyREST is a *Core App*
+Since Cytoscape 3.3.0, CyREST is a part of the Cytoscape core distribution; there is no need to install it separately. If a newer version of CyREST is available, you can follow [these instructions](#upgrading-cyrest) to upgrade it.
 
 ### System Requirements
-Once you install the latest version of Cytoscape, you can use cyREST out of the box.  You don't have to install any additional software.
+Once you install the latest version of Cytoscape, you can use cyREST out of the box. You don't have to install any additional software.
 
 * [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [Cytoscape 3.3.0 or later](http://www.cytoscape.org/download.php)
 
-## Test cyREST
-Checking cyREST is active or not is very simple.  You just need a web browser to test it: 
+## Testing cyREST
+ 
+Two quick methods for testing if cyREST is available are listed below. Note that the port number in these examples is cyREST's default port: 1234. If your cyREST port is different, replace any instances of 1234 in these examples with the current port number.
+
+### Testing cyREST with a Web Browser
+
+To test if cyREST is active with a Web Browser, such as Google Chrome, you can use the following steps:
 
 1. Start Cytoscape
 1. Open web browser
@@ -17,9 +22,9 @@ Checking cyREST is active or not is very simple.  You just need a web browser to
     ```
     http://localhost:1234/v1
     ```
-1. If your browser display a status message like the following, you are ready to use cyREST!
+1. If your browser displays a status message like the following, you are ready to use cyREST!
 
-    ```json
+```json
 {
     "apiVersion": "v1",
     "numberOfCores": 8,
@@ -31,43 +36,11 @@ Checking cyREST is active or not is very simple.  You just need a web browser to
 }
 ```
 
-## Upgrading cyREST
-Although cyREST is a part of the _Core Apps_, you can upgrade it separately once new version of cyREST is available.  There are two ways to do it:
+### Testing cyREST from the command line with curl
 
-1. Start Cytoscape
-1. Upgrade cyREST:
-    * **Option 1: Update from App Manager**
-        1. Open App Manager (*Apps &rarr; App Manager...*)
-        1. Select *Check for Updates* tab
-        1. If newer version of cyREST is available, it will appear in the list
-        1. Select cyREST and click *Update Selected*
-    * **Option 2: Update from App Store**
-        1. Open [App Store page for cyREST](http://apps.cytoscape.org/apps/cyrest)
-        1. If you can see orange ***Upgrade*** button, newer version is available
-        1. Click *Upgrade*
+To test cyREST from the command line, open a terminal in your operating system and execute the following commands:
 
-## Changing port number
-By default, cyREST opens port ***1234*** for communication with other applications.  This can be changed by editing Cytoscape Properties.
-
-### Changing port number from Cytoscape Desktop
-1. Click _**Edit &rarr; Preferences &rarr; Properties...**_
-1. Click _**Add**_
-1. Type **rest.port** and click OK
-1. Type port number, like 8080, and click OK
-1. Restart Cytoscape
-1. Access the port (e.g. http://localhost:8080/v1) and make sure cyREST opens the specified port
-
-### Changing port number from command line
-You can also change the port number by passing a command-line argument when you start Cytoscape.  Let's say, you want to change the **port number from 1234 to 8080**.
-
-1. Open a terminal
-1. ```cd``` to your Cytoscape installation directory
-1. Enter the following command:
-    * Windows: ```./cytoscape.bat -R 8080```
-    * Mac/Linux: ```./cytoscape.sh -R 8080```
-1. Use browser/curl/etc. to access the port 8080 to make sure you can access Cytoscape from the new port:
-
-    ```bash
+```bash
 ❯❯❯ curl -v http://localhost:8080/v1 | jq .
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
@@ -102,8 +75,40 @@ You can also change the port number by passing a command-line argument when you 
 }
 ```
 
+## Upgrading cyREST
+Although cyREST is a part of Cytoscape's _Core Apps_, you can upgrade it separately once a new version of cyREST is available.  There are two ways to do it:
 
-## For Advanced Users: Pitfalls
-If you are running all of your applications, including Cytoscape, Jupyter Notebook, RStudio, etc, in the same machine, you can skip this section.  However, in some cases, you want to run Cytoscape on your workstation for data visualization, and perform data analysis pipelines on AWS or your private clusters.  In that case, you may need to change some port settings and firewall configurations to make them talk to each other.  Please lead the following document to learn how to use such setup. 
+1. Start Cytoscape
+1. Upgrade cyREST:
+    * **Option 1: Update from the [App Manager](http://manual.cytoscape.org/en/stable/App_Manager.html)**
+        1. Open the App Manager (*Apps &rarr; App Manager...*)
+        1. Select the *Check for Updates* tab
+        1. If newer version of cyREST is available, it will appear in the list
+        1. Select cyREST and click *Update Selected*
+    * **Option 2: Update from the [App Store](http://apps.cytoscape.org)**
+        1. Open the [App Store page for cyREST](http://apps.cytoscape.org/apps/cyrest)
+        1. If you can see orange ***Upgrade*** button, a newer version is available
+        1. Click *Upgrade*
 
-* [cyREST and Cloud Computing](Running-your-workflow-in-the-clouds)
+## Changing port number
+By default, cyREST opens port ***1234*** for communication with other applications.  This can be changed by editing Cytoscape Properties.
+
+### Changing port number from Cytoscape Desktop
+1. Click _**Edit &rarr; Preferences &rarr; Properties...**_
+1. Click _**Add**_
+1. Type **rest.port** and click OK
+1. Type port number, like 8080, and click OK
+1. Restart Cytoscape
+1. Access the port (e.g. http://localhost:8080/v1) and make sure cyREST opens the specified port
+
+### Changing port number from command line
+You can also change the port number by passing a command-line argument when you start Cytoscape.  For example, to change the **port number from 1234 to 8080**, you can follow these steps:
+
+1. Open a terminal in your operating system.
+1. ```cd``` to your Cytoscape installation directory
+1. Enter the following command:
+    * Windows: ```./cytoscape.bat -R 8080```
+    * Mac/Linux: ```./cytoscape.sh -R 8080```
+1. Use browser/curl/etc. to access the port 8080 to make sure you can access Cytoscape from the new port, as described [here](#testing-cyrest).
+
+## Additional Info
