@@ -1,3 +1,10 @@
+---
+
+### This page is here for legacy information. For more recent info on accessing Cytoscape through R or Python, please refer to the [Cytoscape Automation Repository](https://github.com/cytoscape/cytoscape-automation).
+
+---
+
+
 ## Setup
 
 ### What you need to start using cyREST
