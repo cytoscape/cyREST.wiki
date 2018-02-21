@@ -21,7 +21,6 @@ __Ono, Keiichiro, et al. "[CyREST: Turbocharging Cytoscape Access for External T
 
 **With cyREST, you can:**
 * Obtain, create, update, and delete [Cytoscape](http://www.cytoscape.org/) data objects from [Jupyter Notebook](http://jupyter.org/)
-* Directly visualize network data stored as [igraph](http://igraph.org/redirect.html) object in R session
 * Script your workflows in your favorite programming languages
 
 ### Highlights
@@ -31,8 +30,9 @@ __Ono, Keiichiro, et al. "[CyREST: Turbocharging Cytoscape Access for External T
 #### Language-Agnostic
 * cyREST provides programmer-friendly simple RESTful API.  This means you can use virtually all kinds of programming languages to access Cytoscape basic functions, such as loading networks, visualizing them with custom Visual Styles, and generating PDF/SVG/PNG files from your network views.
 * Wrappers for popular languages - Python and R are two most-widely used programing languages for network data analysis and visualizations.  We provides wrappers for those languages for more natural APIs for R and Python programmers.
-    * [RCy3](https://www.bioconductor.org/packages/release/bioc/html/RCy3.html) - cyREST wrapper for R users.  It is a part of Bioconductor distribution and it replaces RCytoscape.
-    * [py2cytoscape](https://github.com/idekerlab/py2cytoscape) - Wrapper for Python
+    * [RCy3](https://github.com/cytoscape/RCy3) - Wrapper for R
+    * [py2cytoscape](https://github.com/cytoscape/py2cytoscape) - Wrapper for Python
+    * Additional info and sample scripts available in the [Cytoscape Automation repository](https://github.com/cytoscape/cytoscape-automation)
 
 ![](http://jupyter.org/assets/main-logo.svg)
 
@@ -53,42 +53,26 @@ Network visualization using statistics calculated from network structure.  The e
 
 ----
 
-## Table of Contents
+## Useful Links
 
 ### Introduction
 * [What is cyREST?](Introduction)
-* Samples and descriptions at [Cytoscape App Store](http://apps.cytoscape.org/apps/cyrest)
+* Current version and release history available in the [Cytoscape App Store](http://apps.cytoscape.org/apps/cyrest)
 
 ### Before you start...
-* [Setup Guide](Setup-Guide) (Updated on 7/11/2016)
+* [Setup Guide](Setup-Guide)
 
-### Basic User Guide
-* [Quick Start Guide](Quick-Start-Guide)
-* [Tutorials](Tutorials)
-
-### Advanced User Guide
-* [Building reproducible workflows with cyREST, Jupyter Notebook and Docker](Reproducible-workflows-with-Docker)
-* [cyREST and Clouds](Running-your-workflow-in-the-clouds)
-* Calling cyREST from your services (TBD)
+### User Guides
+* [Trying Cytoscape Automation](https://github.com/cytoscape/cytoscape-automation/wiki/Trying-Automation)
+* More examples and tutorials available at the [Cytoscape Automation repository](https://github.com/cytoscape/cytoscape-automation)
 
 ### References
 * cyREST paper: [CyREST: Turbocharging Cytoscape Access for External Tools via a RESTful API](http://f1000research.com/articles/4-478/v1)
-* **[cyREST API v1 Reference Documentation](http://cytoscape.github.io/cyREST/)**
-
-### Roadmap
-* [Roadmap](Roadmap) (as of July 2016)
-
-### Code Snippet Collection
-(TBD)
-
-* R
-* Python
-* JavaScript
 
 ----
 
 ## Questions?
-Please send us your feature suggestions, questions and comments to our [mailing list](https://groups.google.com/forum/#!forum/cytoscape-app-dev) or direct to me (kono at ucsd edu).
+Please send us your feature suggestions and bug reports to our [issue tracker](https://github.com/cytoscape/cyREST/issues), and any questions or concerns to the [Cytoscape Help Desk](https://groups.google.com/forum/#!forum/cytoscape-helpdesk).
 
 ## License
 * Source Code: [The MIT license](http://opensource.org/licenses/MIT)
