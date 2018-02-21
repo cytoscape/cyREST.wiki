@@ -1,10 +1,10 @@
+---
+
+### This page is here for legacy information.  For the latest setup information please read [this page](Setup-Guide) instead
+
+---
+
 # Installation Guide
-
-----
-
-# This page is obsolete.  Please read [this](Setup-Guide) instead
-
-----
 
 Tested on:
 
