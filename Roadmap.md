@@ -1,6 +1,6 @@
 ---
 
-### This document is here for legacy information.
+### This document is here for legacy information. Planning for code changes is now managed by the [GitHub Issue Tracker](https://github.com/cytoscape/cyREST/issues).
 
 ---
 
