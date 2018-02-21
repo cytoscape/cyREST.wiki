@@ -3,6 +3,12 @@
 ### This page is here for legacy information. For more recent info on changes in CyREST, please refer to the [CyREST App Release History](http://apps.cytoscape.org/apps/cyrest#cy-app-releases-tab)
 
 ## Old Announcements
+* __7/11/2016__: New introduction and [setup guide](Setup-Guide) are available 
+* 5/20/2016: Tutorial added (Using server/cloud/clusters to control Cytoscape)
+* 6/18/2015: User documentation updated
+* 6/14/2015: 0.9.17 released. Layout attributes and local table columns are supported.
+* 6/9/2015: 0.9.16 released. Now Layout parameters are accessible through API.
+* 6/5/2015: Python wrapper (py2cytoscape) released.
 * 6/4/2015: 0.9.15 Released.  Updated for Cytoscape 3.2.1+ and Java 8.  
 * 4/1/2015: 0.9.14 Released.  Edge name bug in POST method has been fixed.
 * 3/23/2015: 0.9.13 Released.  Minor bug fix release.
