@@ -1,3 +1,7 @@
+---
+
+### This page is here for legacy information. For more recent info on changes in CyREST, please refer to the [CyREST App Release History](http://apps.cytoscape.org/apps/cyrest#cy-app-releases-tab)
+
 ## Old Announcements
 * 6/4/2015: 0.9.15 Released.  Updated for Cytoscape 3.2.1+ and Java 8.  
 * 4/1/2015: 0.9.14 Released.  Edge name bug in POST method has been fixed.
