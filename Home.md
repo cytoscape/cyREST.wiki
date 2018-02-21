@@ -17,16 +17,6 @@ __Ono, Keiichiro, et al. "[CyREST: Turbocharging Cytoscape Access for External T
 
 ----
 
-## News:
-* __7/11/2016__: New introduction and [setup guide](Setup-Guide) are available 
-* __5/20/2016__: Tutorial added (Using server/cloud/clusters to control Cytoscape)
-* __6/18/2015__: User documentation updated
-* __6/14/2015__: 0.9.17 released. Layout attributes and local table columns are supported.
-* __6/9/2015__: 0.9.16 released. Now Layout parameters are accessible through API.
-* __6/5/2015__: Python wrapper (py2cytoscape) released.
-
-[News Archive](News-Archive)
-
 ## Introduction and Examples
 
 **With cyREST, you can:**
