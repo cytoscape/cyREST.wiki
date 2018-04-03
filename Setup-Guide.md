@@ -41,7 +41,7 @@ To test if cyREST is active with a Web Browser, such as Google Chrome, you can u
 To test cyREST from the command line, open a terminal in your operating system and execute the following commands:
 
 ```bash
-❯❯❯ curl -v http://localhost:8080/v1 | jq .
+❯❯❯ curl -v http://localhost:1234/v1 | jq .
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying ::1...
