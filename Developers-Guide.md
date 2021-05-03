@@ -4,13 +4,11 @@ CyREST can be built with Maven:
 
 ```mvn clean install```
 
-Code coverage for tests is reported here: ```/target/site/jacoco/index.html``
+Code coverage for tests is reported here:
+
+```/target/site/jacoco/index.html```
 
 ## Architecture Overview
-
-### Delayed Start
-
-CyREST 
 
 ### OSGi JAX-RS Connector
 
@@ -20,7 +18,14 @@ The OSGi JAX-RS Connector ships as an OSGi bundle, and thus cannot be imported i
 
 The management of the dependencies is done using this class: ```/src/main/java/org/cytoscape/rest/internal/task/OSGiJAXRSManager.java```
 
-CyREST packages 
+### Delayed Start
+
+CyREST waits until all apps are completely started before registering all its services. This happens so that its internal app endpoints and Swagger docs are complete before end users can access them. 
+
+### Event Flushing
+
+Cytoscape manages its own events independently of CyREST. When the Cytoscape API makes changes to the network, particularly visualization related ones like style changes, events are created, but not guaranteed to be resolved. Therefore, directly accessing the Cytoscape API is accompanied in CyREST by calls to ```CyEventHelper```'s ```flushPayloadEvents``` method, using CyREST's ```EventFlushRequestFilter``` and ```EventFlushResponseFilter``` Filter implementations.
+
 
 
 
